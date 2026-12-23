@@ -10,6 +10,14 @@
 Relief.js is a game engine built on [Three.js](https://threejs.org/), with physics, avatars, a drone, a visual editor, and
 real maps: put a world at its place on Earth, drop a GeoJSON or CSV file in, see the sun and shade of any day.
 
+<table>
+<tr><td width="50%"><img src="docs/pictures/street-drone.jpg" alt="The demo street, from the drone"><br><sub>The demo street, from the drone</sub></td><td width="50%"><img src="docs/pictures/hours-of-sun.jpg" alt="Hours of direct sun on a day in June, Place des Vosges, Paris"><br><sub>Hours of direct sun on a day in June, Place des Vosges, Paris</sub></td></tr>
+<tr><td width="50%"><img src="docs/pictures/data-layer.jpg" alt="Open data as a layer: year each building was built"><br><sub>Open data as a layer: year each building was built</sub></td><td width="50%"><img src="docs/pictures/studio.jpg" alt="The studio, in the browser"><br><sub>The studio, in the browser</sub></td></tr>
+<tr><td width="50%"><img src="docs/pictures/street.jpg" alt="Walk, sit, take the lift"><br><sub>Walk, sit, take the lift</sub></td><td width="50%"><img src="docs/pictures/pool.jpg" alt="Swim"><br><sub>Swim</sub></td></tr>
+</table>
+
+<sub>Paris: © IGN (Licence Ouverte 2.0), © OpenStreetMap contributors (ODbL). [All credits](examples/demo-world/public/worlds/district/CREDITS.md).</sub>
+
 **Version 0.1: young.** It works and is tested, but names and functions can still change, and it has mostly been used on
 Windows with Chrome. [Tell us](https://github.com/perezjoan/reliefjs/issues) what breaks.
 
