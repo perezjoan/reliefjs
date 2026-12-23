@@ -1,12 +1,36 @@
 {
   "name": "create-reliefjs-app",
-  "version": "0.1.4",
-  "description": "Create a new game project from the template",
+  "version": "0.1.0",
+  "description": "Start a 3D world or game with Relief.js: physics, avatars, a visual editor and real maps, in the browser",
+  "keywords": [
+    "relief.js",
+    "reliefjs",
+    "three.js",
+    "threejs",
+    "3d",
+    "game-engine",
+    "gis",
+    "geojson",
+    "starter",
+    "scaffold"
+  ],
+  "homepage": "https://github.com/perezjoan/reliefjs#readme",
+  "bugs": "https://github.com/perezjoan/reliefjs/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/perezjoan/reliefjs.git",
+    "directory": "packages/create-reliefjs-app"
+  },
+  "license": "MIT",
+  "author": "Joan Perez (https://urbangeoanalytics.com)",
+  "engines": {
+    "node": ">=20.9"
+  },
   "bin": {
-    "create-reliefjs-app": "./dist/index.js"
+    "create-reliefjs-app": "dist/index.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsc -p tsconfig.build.json",
     "check": "tsc --noEmit",
     "prepack": "npm run build",
     "start": "tsx src/index.ts",

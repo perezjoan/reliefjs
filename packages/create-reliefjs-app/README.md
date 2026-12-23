@@ -1,6 +1,10 @@
 # create-reliefjs-app
 
-Scaffold a new 3D game powered by the Relief.js engine.
+Start a 3D world or game with [Relief.js](https://github.com/perezjoan/reliefjs): physics, avatars, a visual editor and real maps, in the browser.
+
+![The demo street](https://raw.githubusercontent.com/perezjoan/reliefjs/main/docs/pictures/street-drone.jpg)
+
+You need [Node.js](https://nodejs.org/) 20.9 or newer and [git](https://git-scm.com/).
 
 ## Quick Start
 
@@ -33,7 +37,7 @@ When run without a project name, the CLI starts in interactive mode and prompts 
 
 Later, `npx create-reliefjs-app update` in your project brings `packages/` and `scripts/` up to date.
 
-The CLI uses pnpm automatically. If pnpm is missing, it will try to enable it with Corepack.
+The CLI uses pnpm automatically. If pnpm is missing and cannot be set up, it says what to run: `npm install -g pnpm@10.10.0`.
 
 ## Examples
 

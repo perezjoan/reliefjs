@@ -125,12 +125,14 @@ pnpm --filter demo-world dev      # the demo worlds, http://localhost:3000
 
 ### Create a new game
 
-In that folder:
-
 ```bash
-pnpm create-game my-game
-pnpm --filter my-game dev         # the game, and its studio at /studio
+npx create-reliefjs-app my-game
+cd my-game
+pnpm dev                          # the game, and its studio at /studio
 ```
+
+It downloads the engine from here, so you need [git](https://git-scm.com/) too. Inside a clone of this repository,
+`pnpm create-game my-game` makes one in `apps/`.
 
 ### The studio on a published site
 

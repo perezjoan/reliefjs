@@ -12,8 +12,7 @@ const REPO_URL =
 const REPO_BRANCH = process.env.RELIEFJS_REPO_BRANCH || "main";
 const PNPM_VERSION = "10.10.0";
 const PNPM_PACKAGE_MANAGER = `pnpm@${PNPM_VERSION}`;
-const PNPM_BOOTSTRAP_COMMAND =
-  `corepack enable && corepack prepare ${PNPM_PACKAGE_MANAGER} --activate`;
+const PNPM_BOOTSTRAP_COMMAND = `npm install -g ${PNPM_PACKAGE_MANAGER}`;
 
 const TEMPLATES = [
   { name: "starter", description: "Minimal game setup with player controls" },
@@ -125,34 +124,57 @@ function canRunCommand(command: string) {
   }
 }
 
-function ensurePnpmAvailable() {
-  if (canRunCommand("pnpm --version")) {
-    return;
-  }
+/** True when pnpm can be used, after trying to set it up with Corepack. */
+function pnpmAvailable(): boolean {
+  if (canRunCommand("pnpm --version")) return true;
 
   console.log(pc.dim("pnpm was not found. Trying to set it up with Corepack..."));
+  // Not in every Node.js, and on Windows only allowed to administrators
+  const ready =
+    canRunCommand("corepack enable") &&
+    canRunCommand(`corepack prepare ${PNPM_PACKAGE_MANAGER} --activate`) &&
+    canRunCommand("pnpm --version");
+  if (ready) console.log(pc.dim("pnpm is ready."));
+  return ready;
+}
 
-  if (!canRunCommand("corepack --version")) {
-    console.error("Error: pnpm is required to work with this project.");
-    console.error(`Run:\n  ${PNPM_BOOTSTRAP_COMMAND}`);
-    process.exit(1);
-  }
+function ensurePnpmAvailable() {
+  if (pnpmAvailable()) return;
+  console.error("Error: pnpm is needed to install the packages.");
+  console.error(`Run:\n  ${PNPM_BOOTSTRAP_COMMAND}\n  pnpm install`);
+  process.exit(1);
+}
 
-  try {
-    execSync("corepack enable", { stdio: "pipe" });
-    execSync(`corepack prepare ${PNPM_PACKAGE_MANAGER} --activate`, {
-      stdio: "pipe",
-    });
-    execSync("pnpm --version", { stdio: "pipe" });
-    console.log(pc.dim("pnpm is ready."));
-  } catch (err: any) {
-    console.error("Failed to set up pnpm automatically.");
-    console.error(`Run:\n  ${PNPM_BOOTSTRAP_COMMAND}`);
-    if (err.stderr) {
-      console.error(err.stderr.toString());
-    }
-    process.exit(1);
+/** The root package.json of a project: the engine's, with commands for the game. */
+function toProjectPackage(rootPkg: Record<string, any>, projectName: string, gameName: string) {
+  rootPkg.name = projectName;
+  rootPkg.packageManager = PNPM_PACKAGE_MANAGER;
+  rootPkg.workspaces = ["packages/*", "apps/*"];
+  rootPkg.scripts = { ...rootPkg.scripts };
+  for (const script of ["dev", "build", "start", "check"]) {
+    rootPkg.scripts[script] = getWorkspaceScriptCommand(gameName, script);
   }
+  delete rootPkg.scripts["create-game"];
+  return rootPkg;
+}
+
+function projectReadme(projectName: string) {
+  return `# ${projectName}
+
+A 3D world made with [Relief.js](https://github.com/perezjoan/reliefjs).
+
+\`\`\`bash
+pnpm install
+pnpm dev
+\`\`\`
+
+Then open the address it shows: \`/\` is the game, \`/studio\` the editor.
+
+- The game: \`apps/${projectName}\`
+- The engine and the studio: \`packages\`. \`npx create-reliefjs-app update\` brings them up to date.
+
+The engine comes under the MIT licence, see LICENSE and NOTICE.md.
+`;
 }
 
 function cleanupScaffold(
@@ -197,22 +219,12 @@ function cleanupScaffold(
   // Update root package.json — set name and generated-project scripts
   const rootPkgPath = path.join(projectDir, "package.json");
   if (fs.existsSync(rootPkgPath)) {
-    const rootPkg = readJson(rootPkgPath);
-    rootPkg.name = projectName;
-    rootPkg.packageManager = PNPM_PACKAGE_MANAGER;
-    rootPkg.workspaces = ["packages/*", "apps/*"];
-    rootPkg.scripts = {
-      ...rootPkg.scripts,
-      dev: getWorkspaceScriptCommand(projectName, "dev"),
-      build: getWorkspaceScriptCommand(projectName, "build"),
-      start: getWorkspaceScriptCommand(projectName, "start"),
-      check: getWorkspaceScriptCommand(projectName, "check"),
-    };
-    delete rootPkg.scripts["create-game"];
-    delete rootPkg.scripts["template:dev"];
-    delete rootPkg.scripts["template:check"];
-    writeJson(rootPkgPath, rootPkg);
+    writeJson(rootPkgPath, toProjectPackage(readJson(rootPkgPath), projectName, projectName));
   }
+
+  // The engine's own front page is not the project's
+  fs.writeFileSync(path.join(projectDir, "README.md"), projectReadme(projectName));
+  fs.rmSync(path.join(projectDir, "CONTRIBUTING.md"), { force: true });
 
   // Update pnpm-workspace.yaml — remove "examples/*", ensure "apps/*"
   const workspacePath = path.join(projectDir, "pnpm-workspace.yaml");
@@ -498,7 +510,15 @@ async function update(options: CliOptions) {
     // Update root package.json — preserve name, clean up scripts
     const currentRootPkg = readJson(path.join(projectDir, "package.json"));
     const newRootPkg = readJson(path.join(repoDir, "package.json"));
-    newRootPkg.name = currentRootPkg.name;
+    toProjectPackage(newRootPkg, currentRootPkg.name, currentRootPkg.name);
+    // what was added or changed in the project stays
+    newRootPkg.scripts = { ...currentRootPkg.scripts, ...newRootPkg.scripts };
+    for (const script of ["dev", "build", "start", "check"]) {
+      if (currentRootPkg.scripts?.[script]) newRootPkg.scripts[script] = currentRootPkg.scripts[script];
+    }
+    for (const kind of ["dependencies", "devDependencies"]) {
+      newRootPkg[kind] = { ...currentRootPkg[kind], ...newRootPkg[kind] };
+    }
     writeJson(path.join(projectDir, "package.json"), newRootPkg);
 
     // Update pnpm-workspace.yaml — remove examples/* line, ensure apps/*
@@ -779,23 +799,15 @@ async function scaffold(options: CliOptions) {
 
   // Dependency installation
   let depsInstalled = false;
-  if (!options.skipInstall) {
-    ensurePnpmAvailable();
-    const installSpinner = createSpinner("Installing dependencies...");
-    installSpinner.start();
+  const hasPnpm = options.skipInstall || pnpmAvailable();
+  if (!options.skipInstall && hasPnpm) {
+    // Minutes, the first time: show what pnpm is doing
+    console.log("\nInstalling the packages. The first time takes a few minutes.\n");
     try {
-      execSync("pnpm install", {
-        cwd: projectDir,
-        stdio: "pipe",
-      });
-      installSpinner.stop("Dependencies installed.");
+      execSync("pnpm install", { cwd: projectDir, stdio: "inherit" });
       depsInstalled = true;
-    } catch (err: any) {
-      installSpinner.stop();
-      console.error("Failed to install dependencies:");
-      if (err.stderr) {
-        console.error(err.stderr.toString());
-      }
+    } catch {
+      console.error("\nThe packages could not be installed. The project is there: try \"pnpm install\" in it.");
       process.exit(1);
     }
   }
@@ -809,6 +821,9 @@ async function scaffold(options: CliOptions) {
   console.log();
   console.log("Next steps:");
   console.log(`  ${pc.cyan(`cd ${projectName}`)}`);
+  if (!hasPnpm) {
+    console.log(`  ${pc.cyan(PNPM_BOOTSTRAP_COMMAND)}`);
+  }
   if (!depsInstalled) {
     console.log(`  ${pc.cyan("pnpm install")}`);
   }
