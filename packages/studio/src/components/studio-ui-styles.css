@@ -1,0 +1,135 @@
+/* Placement of the studio's panels around the 3D view. */
+
+/* === Editor area: between the top bar and the status bar, right of the rail === */
+.studioEditor {
+  bottom: var(--studio-bottom);
+  display: flex;
+  left: var(--studio-rail);
+  pointer-events: none;
+  position: fixed;
+  right: 0;
+  top: var(--studio-top);
+}
+
+.studioEditor > .tabs {
+  align-items: flex-start;
+  display: flex;
+  height: 100%;
+  z-index: 2;
+}
+
+/* === Right column: layers and inspector === */
+.rightPanels {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  height: 100%;
+  margin-left: auto;
+  min-height: 0;
+  position: relative;
+  width: var(--rightPanelWidth);
+  z-index: 2;
+}
+
+.rightPanelDivision {
+  background: var(--color-studio-panel);
+  border-bottom: 1px solid var(--color-studio-line);
+  border-left: 1px solid var(--color-studio-line);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  pointer-events: auto;
+  position: relative;
+  width: 100%;
+}
+
+/* === Edges that can be dragged === */
+.studio-resize-x,
+.studio-resize-y {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  pointer-events: auto;
+  position: absolute;
+  touch-action: none;
+  z-index: 12;
+}
+
+.studio-resize-x {
+  cursor: col-resize;
+  height: 100%;
+  top: 0;
+  width: 6px;
+}
+
+.studio-resize-y {
+  cursor: row-resize;
+  height: 7px;
+  left: 0;
+  width: 100%;
+}
+
+.studio-resize-x:hover,
+.studio-resize-x:active,
+.studio-resize-y:hover,
+.studio-resize-y:active {
+  background: var(--color-studio-accent);
+  opacity: 0.6;
+}
+
+/* === Inspector taken out of the column === */
+.centerPanel {
+  flex-grow: 1;
+  position: relative;
+  transform: none !important;
+}
+
+.centerEditSizeYBounds {
+  bottom: var(--detached-edit-panel-bottom);
+  height: calc(
+    100% - var(--detached-edit-panel-top) - var(--detached-edit-panel-bottom) -
+      100px
+  );
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+}
+
+.centerEditComponent {
+  background: var(--color-studio-panel);
+  border: 1px solid var(--color-studio-line-strong);
+  border-radius: var(--radius-studio);
+  display: flex;
+  flex-direction: column;
+  max-height: var(--detached-edit-panel-maxheight);
+  min-height: 0;
+  overflow: hidden;
+  pointer-events: auto;
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  width: 240px;
+  z-index: 1 !important;
+}
+
+.centerEditComponentDrag {
+  height: 100%;
+  left: 0;
+  pointer-events: auto;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.centerResizeBar {
+  cursor: row-resize !important;
+  height: 9px;
+  left: calc(100% - 248px + var(--detached-edit-panel-left));
+  pointer-events: auto;
+  position: absolute;
+  top: calc(var(--detached-edit-panel-top) + var(--detached-edit-panel-maxheight) + 2px);
+  width: 240px;
+  z-index: 2 !important;
+}

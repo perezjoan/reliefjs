@@ -1,0 +1,18 @@
+[
+  {
+    "id": "street",
+    "title": "Slum street",
+    "description": "For games and virtual worlds: a street at night to walk, climb, swim and fly in.",
+    "image": "/worlds/street.jpg",
+    "folder": "",
+    "credit": ""
+  },
+  {
+    "id": "district",
+    "title": "Place des Vosges, Paris",
+    "description": "For maps and city data: a real neighbourhood with its buildings, trees, streets, sun and shade.",
+    "image": "/worlds/district.jpg",
+    "folder": "worlds/district",
+    "credit": "Buildings, terrain, photo, streets: © IGN BD TOPO, RGE ALTI, BD ORTHO (Licence Ouverte 2.0). Trees, places, names, roof shapes: © OpenStreetMap contributors (ODbL). Population: GHS-POP R2023A, European Commission JRC (CC BY 4.0). Made with OpenGeoWorld."
+  }
+]

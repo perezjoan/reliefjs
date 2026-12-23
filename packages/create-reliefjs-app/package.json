@@ -1,0 +1,29 @@
+{
+  "name": "create-reliefjs-app",
+  "version": "0.1.4",
+  "description": "Create a new game project from the template",
+  "bin": {
+    "create-reliefjs-app": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "prepack": "npm run build",
+    "start": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@inquirer/prompts": "^7",
+    "picocolors": "^1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.21.0",
+    "typescript": "^5",
+    "vitest": "^3"
+  }
+}

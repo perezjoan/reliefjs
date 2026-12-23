@@ -1,0 +1,486 @@
+/* Layers list */
+
+.world-items-container {
+    position: relative;
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    color: var(--color-studio-text);
+    width: 100%;
+    border-radius: var(--radius-studio);
+    height: 100%;
+    max-height: calc(100%);
+    pointer-events: auto;
+}
+
+.world-items-container.isDragging .editLabel {
+    display: none;
+}
+
+.world-items-container.isDragging .worldItem.droppable > div > div > .world-item,
+.world-items-container.isDragging .worldItem.droppable > div > div > .world-item-button {
+    opacity: 0.5;
+}
+
+.world-items-container.isDragging .worldItem:not(.droppable) > div > div > .world-item,
+.world-items-container.isDragging .worldItem:not(.droppable) > div > div > .world-item-button {
+    opacity: 0.1;
+}
+
+.world-items-container.isDragging .rootDragIndicator:not(.hidden) {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.world-items-container.isDragging .resizer {
+    pointer-events: none;
+    opacity: 0.35;
+}
+
+.world-items-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 12px;
+    min-height: 0;
+    height: 100%;
+    width: 100%;
+    min-width: var(--rightPanelWidth);
+    overflow: hidden;
+}
+
+.world-items-wrapper {
+    position: relative;
+    width: calc(100% + 24px);
+    margin-left: -12px;
+    padding: 0 8px;
+    min-height: 0;
+    display: flex;
+    flex-grow: 1;
+}
+
+.world-items-wrapper .scrollable-wrapper {
+    flex-direction: column;
+    min-height: 100%;
+    padding-right: 0;
+}
+
+.world-items-wrapper .scrollable-wrapper > .worldItem {
+    margin-left: -8px;
+    width: calc(100% + 8px);
+}
+
+/* World Item States */
+.worldItem {
+    width: 100%;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+}
+
+.worldItem:not(.highlighted) > div > div > .world-item:hover,
+.worldItem:not(.highlighted) > div > div > .world-item-button:hover {
+    background-color: var(--color-studio-raised);
+}
+
+.worldItem:not(.highlighted) > div > div > .world-item:hover::before,
+.worldItem:not(.highlighted) > div > div > .world-item-button:hover::before {
+    background-color: var(--color-studio-raised);
+}
+
+.worldItem:not(.highlighted) > div > div > .world-item:hover .world-items-collapse-icon,
+.worldItem:not(.highlighted) > div > div > .world-item-button:hover .world-items-collapse-icon {
+    background: var(--color-studio-raised);
+}
+
+.worldItem .world-item:hover::before,
+.worldItem .world-item-button:hover::before {
+    border-color: var(--color-studio-line-strong);
+}
+
+.worldItem .world-item:hover .world-items-item-actions,
+.worldItem .world-item-button:hover .world-items-item-actions {
+    pointer-events: auto;
+}
+
+.worldItem.isDraggedOver:not(.highlighted) > div > div > .world-item::before,
+.worldItem.isDraggedOver:not(.highlighted) > div > div > .world-item-button::before {
+    border-color: var(--color-studio-line-strong);
+}
+
+.worldItem.isDraggedOver.droppable > div > div > .world-item,
+.worldItem.isDraggedOver.droppable > div > div > .world-item-button {
+    opacity: 1;
+}
+
+.worldItem.isDraggedOver.droppable .world-items-reorder-drop {
+    pointer-events: auto;
+}
+
+.worldItem.highlighted > .world-item .world-items-item-actions {
+    pointer-events: auto;
+}
+
+.worldItem.highlighted > div > div > .world-item,
+.worldItem.highlighted > div > div > .world-item-button {
+    background-color: var(--color-studio-hover);
+}
+
+.worldItem.highlighted .world-items-collapse-icon {
+    background: var(--color-studio-hover);
+}
+
+.worldItem.highlighted .world-items-item-children > div > .worldItem .world-item,
+.worldItem.highlighted .world-items-item-children > div > .worldItem .world-item-button {
+    background-color: var(--color-studio-raised);
+}
+
+.worldItem.highlighted .world-items-item-children > div > .worldItem .world-items-collapse-icon {
+    background-color: var(--color-studio-raised);
+}
+
+.worldItem .world-items-drag-error > .world-item,
+.worldItem .world-items-drag-error > .world-item-button {
+    background-color: color-mix(in srgb, var(--color-studio-error) 30%, var(--color-studio-panel)) !important;
+}
+
+.worldItem .world-items-drag-error > .world-item::before,
+.worldItem .world-items-drag-error > .world-item-button::before {
+    background-color: color-mix(in srgb, var(--color-studio-error) 30%, var(--color-studio-panel)) !important;
+}
+
+.worldItem.isDragged .world-item {
+    background-color: var(--color-studio-hover) !important;
+}
+
+.worldItem.isDragged .world-items-item-children {
+    background-color: var(--color-studio-hover) !important;
+}
+
+/* Reorder Drop Indicator */
+.worldItem .world-items-reorder-drop {
+    position: absolute;
+    top: -1px;
+    right: 0;
+    width: var(--rightPanelWidth);
+    height: 10px;
+    z-index: 20;
+    flex-shrink: 0;
+    pointer-events: none;
+}
+
+.worldItem .world-items-reorder-drop.world-items-reorder-hovered::before {
+    content: "";
+}
+
+.worldItem .world-items-reorder-drop::before {
+    height: 2px;
+    width: 100%;
+    background-color: var(--color-studio-cyan);
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.worldItem .world-items-reorder-drop:last-child {
+    bottom: 0;
+    top: auto;
+}
+
+.worldItem .world-items-reorder-drop:last-child::before {
+    bottom: -1px;
+    top: auto;
+}
+
+/* World Item Collapse */
+.world-item-collapse {
+    width: 100%;
+}
+
+.world-item-collapse > .world-items-item-children {
+    position: relative;
+    padding-left: 27px;
+}
+
+.world-item-collapse:not(.collapsed) > .world-item {
+    color: var(--color-studio-text);
+}
+
+.world-item-collapse.collapsed .icon--chevron-bottom {
+    transform: rotate(-90deg);
+}
+
+.world-item-collapse.collapsed > .world-item > .world-items-item-icon {
+    opacity: 1;
+}
+
+.world-item-collapse.collapsed.hasChildren > .world-item > .icon--chevron-bottom {
+    opacity: 1;
+}
+
+/* Item Base Styles */
+.world-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: 28px;
+    padding: 0 20px 0 24px;
+    cursor: pointer;
+    color: var(--color-studio-muted);
+    font-size: 12px;
+    line-height: 16px;
+    min-width: 0;
+    transition: transform 0.25s var(--ease-out-quad);
+}
+
+.world-item::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: inherit;
+    width: var(--rightPanelWidth);
+    border-top: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    height: 100%;
+    pointer-events: none;
+    content: "";
+}
+
+.world-item > .icon--chevron-bottom {
+    color: var(--color-studio-text);
+    position: absolute;
+    top: calc(50% - 6px);
+    left: 7px;
+}
+
+/* Item Components */
+.world-items-item-image {
+    height: 22px;
+    width: 22px;
+    position: relative;
+    margin-right: 8px;
+    flex-shrink: 0;
+    border-radius: var(--radius-studio-sm);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.world-items-item-icon {
+    height: 22px;
+    width: 22px;
+    border-radius: var(--radius-studio-sm);
+    overflow: hidden;
+    position: relative;
+    margin-right: 8px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.world-items-item-icon .icon {
+    color: var(--color-studio-muted);
+}
+
+.world-items-collapse-icon {
+    z-index: 0;
+    position: absolute;
+    left: 2px;
+    top: 4px;
+    height: 20px;
+    width: 20px;
+    background-color: var(--color-studio-panel);
+}
+
+.world-items-item-label-container {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+    height: 26px;
+    min-width: 0;
+    position: relative;
+}
+
+.world-items-item-label-container > .icon {
+    flex-shrink: 0;
+}
+
+.world-items-item-label-container:focus-within {
+    flex-grow: 1;
+    width: 100%;
+}
+
+.world-items-item-label-container:focus-within ~ .world-items-item-actions {
+    display: none;
+}
+
+.world-items-rename-wrapper {
+    min-width: 0;
+}
+
+/* Name field, shared rules are in studio-theme.css */
+.world-items-item-label-container .rename-field {
+    position: relative;
+    min-width: 0;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    color: currentColor;
+}
+
+/* Item Actions */
+.world-items-item-actions {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: -11px;
+    flex-shrink: 0;
+    pointer-events: none;
+}
+
+.world-items-hover-btn {
+    opacity: 0;
+}
+
+.world-item:hover .world-items-hover-btn,
+.world-item-button:hover .world-items-hover-btn,
+.worldItem.highlighted .world-items-hover-btn,
+.world-items-hover-btn:focus-visible {
+    opacity: 1;
+}
+
+/* State Indicator - flex container with padding, not a circle */
+.world-items-state-indicator {
+    position: relative;
+    color: var(--color-studio-faint);
+    padding: 0 4px;
+    display: flex;
+    flex-shrink: 0;
+}
+
+.world-items-state-indicator:first-of-type {
+    padding-left: 8px;
+}
+
+.world-items-state-indicator:last-of-type {
+    padding-right: 0;
+}
+
+.world-items-state-indicator.world-items-behavior {
+    color: var(--color-studio-cyan);
+}
+
+/* Quick Actions - relative container with margin, not absolute dropdown */
+.world-items-quick-actions {
+    position: relative;
+    margin-left: 6px;
+}
+
+.world-items-quick-actions.world-items-show-menu::before {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    content: "";
+    height: 6px;
+}
+
+.world-items-quick-actions-buttons {
+    display: flex;
+    flex-direction: column;
+}
+
+.world-items-action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    color: var(--color-studio-muted);
+    position: relative;
+    z-index: 6;
+}
+
+.world-items-action-btn .icon {
+    pointer-events: none;
+    color: currentColor;
+}
+
+.world-items-action-btn:hover {
+    color: var(--color-studio-text);
+}
+
+.world-items-action-btn.world-items-active-btn {
+    border-radius: var(--radius-studio-sm);
+    background: var(--color-studio-hover);
+}
+
+/* Tree Visualization Lines */
+.world-items-tree-container {
+    --lineWidth: 1px;
+
+    position: absolute;
+    left: 12px;
+    top: 0;
+    height: 100%;
+    pointer-events: none;
+}
+
+.world-items-tree-vertical-line {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: var(--lineWidth);
+    height: 100%;
+    background-color: var(--color-studio-line-strong);
+}
+
+.world-items-tree-horizontal-line {
+    position: absolute;
+    top: 50%;
+    left: var(--lineWidth);
+    transform: translateY(-50%);
+    width: 7px;
+    height: var(--lineWidth);
+    background-color: var(--color-studio-line-strong);
+}
+
+.world-items-tree-vertical-collapse {
+    display: none;
+    position: absolute;
+    left: 27px;
+    top: calc(50% + 5px);
+    width: var(--lineWidth);
+    height: calc(50% - 5px);
+    background-color: var(--color-studio-line-strong);
+}
+
+/* Last child tree line adjustments */
+.world-items-child-marker:last-child > div > div > div > div > div > .world-items-tree-vertical-line {
+    height: 50%;
+}
+
+.world-items-child-marker:last-child > div > div > div > div > div > .world-items-tree-horizontal-line {
+    left: 0;
+}
+
+.world-items-child-marker:last-child .world-item-collapse > div:nth-child(2) > div > .world-items-tree-vertical-line {
+    display: none;
+}
+
+/* Show Menu State */
+.world-items-container.world-items-show-menu .world-items-item-actions {
+    pointer-events: auto;
+}
+
+.world-items-container.world-items-show-menu .world-items-hover-btn {
+    opacity: 1;
+}

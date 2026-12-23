@@ -1,0 +1,529 @@
+lon,lat,name,group,kind,top_alt_m
+2.3626372,48.8544631,"Artistes Coiffeurs, Coloristes",shop,hairdresser,33.9
+2.3633876,48.8553344,"Primelec Services - Chauffage, Plomberie, Climatisation, Électricité",craft,electrician,52.7
+2.3631787,48.8567362,% Arabica,service,cafe,49.8
+2.3629993,48.8569686,17h10,shop,clothes,34.6
+2.3677924,48.8570482,190,service,doctors,37
+2.3643907,48.8537013,1905,service,pub,34.6
+2.3624095,48.8546316,5àsec,shop,dry cleaning,33.9
+2.3664789,48.8551982,À la mémoire des enfants de cette école maternelle,historic,memorial,50.4
+2.3632945,48.8548998,A Modo Mio,service,restaurant,53.7
+2.3639888,48.8540583,Abacor,service,bureau de change,53.8
+2.3685792,48.8567037,Academy Scooters,shop,motorcycle,37.7
+2.3639714,48.856628,Acqua di Parma,shop,perfumery,47.8
+2.3631659,48.8568744,Aesop,shop,cosmetics,34.6
+2.3682575,48.8554561,Agnès B.,shop,clothes,53.2
+2.3634459,48.8544931,Air Vintage,shop,clothes,48.5
+2.3640184,48.8543275,Alice & Anaïs,shop,jewelry,48.6
+2.3645851,48.8576761,All in Sushi,service,restaurant,34.5
+2.3681017,48.8561554,Allibert Trekking,shop,travel agency,52.6
+2.3686442,48.8564073,AlterSmoke,shop,e-cigarette,37.9
+2.3632513,48.8568654,American Vintage,shop,clothes,55.5
+2.3646381,48.8563154,Amorino,service,ice cream,43.3
+2.3651085,48.8539895,Anma,shop,shoes,52.8
+2.3661099,48.8563739,Anne,service,restaurant,35
+2.3650199,48.8573032,Antik Batik,shop,clothes,53
+2.3628099,48.8544898,Apertivus,shop,deli,33.6
+2.3682476,48.8534535,Appel du 18 juin,historic,memorial,36.8
+2.3651071,48.8542205,Argenterie d'Antan,shop,jewelry,49.4
+2.3672301,48.8562342,Art Jingle,shop,art,56.5
+2.3648922,48.8564529,Art symbol gallery,shop,art,49.8
+2.3668233,48.8561156,Art symbol gallery,shop,art,51.7
+2.3669805,48.855938,Atatakai,shop,pastry,50.7
+2.3673617,48.8549975,Atelier 24...,craft,handicraft,51.3
+2.3673887,48.855506,Atelier 7,shop,hairdresser,49.7
+2.3622804,48.8549874,Atelier Bzz,shop,jewelry,34.4
+2.3680792,48.8562638,Atelier Guigue,shop,interior decoration,52.6
+2.3640504,48.8540324,Atelier Joseph,shop,optician,53.6
+2.3638759,48.8576851,Ateliers des beaux-arts de la ville de Paris - Centre Sévigné,service,school,34.1
+2.3627261,48.8545152,Au Bouquet Saint-Paul,service,restaurant,33.6
+2.362459,48.8546141,Au Nom de la Rose,shop,florist,33.9
+2.3677386,48.8559345,Auberge Chez Rosito,service,restaurant,49.6
+2.3675235,48.8537619,Auberge de Venise,service,restaurant,35
+2.3643074,48.8573429,Autrement les sols,craft,parquet layer,54
+2.3624082,48.8544188,Aux Comptoirs du Chineur,shop,second hand,34.1
+2.364091,48.8542989,Avril,shop,cosmetics,48.6
+2.3644401,48.8535693,B.Better,service,restaurant,35
+2.3669544,48.8560566,babka zana,shop,bakery,35.1
+2.3652091,48.8569038,Balauff,service,exhibition centre,47.2
+2.3634258,48.8567767,Balmain,shop,perfumery,47.3
+2.36529,48.8536358,Bältis,service,ice cream,34.7
+2.3681762,48.8535279,Banque de France,service,bank,36.5
+2.3677839,48.8575642,BAR'EN,service,bar,36.7
+2.3649661,48.854489,BARATRUF,service,bar,54.5
+2.3683993,48.8538017,Bastille - Beaumarchais,service,bicycle rental,35.6
+2.3630412,48.8556162,BDJ,service,restaurant,53.2
+2.36842,48.8555036,Beaumarchais - Pas de la Mule,service,bicycle rental,38.2
+2.3629888,48.8544188,Beillevaire,shop,cheese,33.6
+2.3645029,48.8541736,Belair,shop,vacant,49.7
+2.3650472,48.8564242,Belairfineart,tourism,gallery,49.8
+2.3634928,48.8544748,Belle Demoiselle,shop,clothes,48.5
+2.3630402,48.8543969,Benoit chocolats,shop,chocolate,33.7
+2.3643795,48.8554424,Bernard Cointreau,service,doctors,50.3
+2.3659439,48.8570267,Bernard Sylvain,shop,jewelry,50.2
+2.3649173,48.8543763,Birague Pressing,shop,dry cleaning,49.6
+2.3627248,48.8565867,Birdy,shop,jewelry,50.5
+2.3624649,48.856098,Birkenstock,shop,shoes,35.5
+2.3667526,48.8536236,Bistrot d'Antoine,service,cafe,34.9
+2.3673888,48.8555777,Bistrot de l'Oulette,service,restaurant,49.7
+2.3674336,48.8541336,Bistrot des Tournelles,service,restaurant,34.5
+2.3682032,48.8557195,Bistrot des Vosges,service,restaurant,61.1
+2.3631493,48.855018,Bloom Sushi,service,restaurant,52.2
+2.3641318,48.8564502,Bobbi Brown,shop,cosmetics,47.4
+2.3669007,48.8536848,Bobby,shop,clothes,34.8
+2.3633348,48.8552638,Body Minute,shop,beauty,52.4
+2.3677701,48.8558052,Bohemia,shop,antiques,51.8
+2.3624387,48.8560456,Bompard,shop,clothes,35.6
+2.3636318,48.8566,Bon Parfumeur,shop,perfumery,49.2
+2.3652281,48.8536536,Boulangerie Saint-Antoine,shop,bakery,34.6
+2.364668,48.8561539,Brach pâtisserie par Yann Bris,shop,pastry,50.9
+2.3680433,48.8539095,Brasserie Bofinger,service,restaurant,35
+2.3674297,48.8536145,BRED,service,bank,35.2
+2.3673756,48.8535422,BRED,service,atm,35.3
+2.3674272,48.8535089,BRED,service,atm,35.4
+2.3672129,48.856019,Brigat’,shop,bakery,56.3
+2.3670789,48.856042,Brigat’,service,ice cream,56.3
+2.3649013,48.8543357,Bring France Home,shop,gift,49.6
+2.3672319,48.8537757,Brutus,service,restaurant,34.8
+2.3635679,48.8546854,Bulle de Plaisir,shop,beauty,48.1
+2.3632394,48.8545816,By Luna,shop,clothes,45.9
+2.3630213,48.8567788,Byredo,shop,perfumery,34.7
+2.363173,48.8546017,C'est deux euros,shop,variety store,40.4
+2.3671753,48.8571142,Cabinet médical des Minimes,service,clinic,51.6
+2.3635503,48.8539113,Café Abel,service,cafe,34.6
+2.3647398,48.8537881,Café des Mousquétaires,service,cafe,51.2
+2.364803,48.8537661,Café des Mousquétaires,service,cafe,51.3
+2.368253,48.8536169,Café des Phares,service,cafe,36.3
+2.3667622,48.855938,Café Hugo,service,restaurant,50.7
+2.3660009,48.8546885,Café Papapa,service,cafe,51.3
+2.3627269,48.8547852,Caisse d'Épargne,service,bank,52.5
+2.3633111,48.8545612,Calzedonia,shop,clothes,45.9
+2.3636699,48.8565877,Camper,shop,shoes,51.1
+2.3659063,48.8540797,Capitaine,service,restaurant,51.2
+2.3654726,48.8563455,Carette,service,restaurant,53.3
+2.3685603,48.8541657,Carrefour City,shop,convenience,36.6
+2.3659236,48.8541499,Casa Emirante,service,restaurant,51.1
+2.3625716,48.8551469,Casa Treo,shop,deli,52.6
+2.3637769,48.8566884,Caudalie,shop,cosmetics,47.3
+2.3645414,48.8536757,Cave des Pyrénées,shop,wine,34.6
+2.3644933,48.8557242,Cécile & Jeanne,shop,jewelry,49.4
+2.3630503,48.8569027,Cécile Jeanne,shop,jewelry,34.6
+2.3625341,48.8562319,Ceintures Losco (Sévigné),shop,clothes,35.1
+2.3682325,48.8535765,Centre médical Bastille,service,doctors,36.5
+2.3635577,48.8536318,Centre Sportif Neuve Saint-Pierre,leisure,sports centre,35.1
+2.3662967,48.8536912,Change or,service,bureau de change,53.1
+2.3646241,48.8541226,Chez Bernard,shop,clothes,48.9
+2.3629744,48.8555266,Chez Cyril,service,restaurant,53.6
+2.3672138,48.8567071,Chez Janou,service,restaurant,60.3
+2.3678832,48.8559076,Chocolaterie Josephine Vannier,shop,chocolate,52.7
+2.3628253,48.85559,Chouette,service,restaurant,53.2
+2.366612,48.8555615,Christian Louis,shop,perfumery,51.3
+2.3681515,48.8560682,Christian Pingeon Ébeniste,craft,cabinet maker,52.7
+2.3626997,48.8565209,Claudie Pierlot,shop,clothes,34.8
+2.3661453,48.8537281,Claudie Pierlot,shop,vacant,53.9
+2.3685173,48.8544823,Clothes Attitude,shop,clothes,37
+2.3683361,48.8576937,Clotilde de Vaux,tourism,artwork,38
+2.3676879,48.8539313,Coiffure et Nature,shop,hairdresser,34.9
+2.3657745,48.8535436,Collège privé Les Francs Bourgeois,service,school,34.9
+2.3631867,48.8575432,Collège Victor Hugo,service,school,34
+2.3627584,48.8551646,Color forever Nail Bar,shop,perfumery,53.2
+2.363401,48.8575456,Comptoir de l'Image,shop,books,33.8
+2.364465,48.8563172,Comptoir des Cotonniers,shop,clothes,54.5
+2.3642164,48.8542558,Contesse,shop,shop,49
+2.3684192,48.854909,Convertible Contemporain,shop,furniture,37.3
+2.3678391,48.8574219,Cordonnerie atelier Beaumarchais,craft,key cutter,37.5
+2.3642976,48.8570497,Coton doux,shop,clothes,47.5
+2.3660901,48.8574199,Couleurs & Cachemire,shop,fashion accessories,48.3
+2.3625537,48.8565654,Courtois,shop,fashion accessories,35
+2.3678771,48.8534824,Crédit Mutuel,service,bank,36.2
+2.3664298,48.8536698,Creem,service,cafe,34.9
+2.3629269,48.8547342,Crêperie de Turenne,service,fast food,51.2
+2.3669547,48.8537295,CSE,service,doctors,34.8
+2.3685864,48.8571588,Cuba Compagnie,service,bar,36.4
+2.3645365,48.8558271,Dammann Frères,shop,tea,48.5
+2.3644713,48.8556582,Debauve & Gallais,shop,chocolate,49.4
+2.3642349,48.8539678,Debby Doll,shop,clothes,53
+2.3628836,48.8544655,Delice House,service,restaurant,33.6
+2.3667184,48.8576536,Denovembre,shop,fashion accessories,34.3
+2.3626212,48.8563889,Des Petits Hauts,shop,clothes,52.2
+2.367585,48.853793,Dessange,shop,hairdresser,34.8
+2.3670544,48.8559228,DICE,service,restaurant,50.7
+2.3628844,48.8547117,Dileme,shop,clothes,51.2
+2.3643316,48.8542151,Dileme,shop,clothes,49.6
+2.3636779,48.8567179,Diptyque',shop,perfumery,47.3
+2.3629971,48.8567073,Doki doki,shop,gift,34.6
+2.3625173,48.8553861,Double Fond,service,theatre,52.7
+2.3625438,48.855379,Double Fond,service,cafe,52.7
+2.3678678,48.8573044,E.Massoc,shop,furniture,38.1
+2.3672307,48.8569288,Écho 119 Galerie & Librairie Photo,tourism,gallery,55.7
+2.3678501,48.8573791,Eclat,service,cafe,37.6
+2.3630574,48.8535551,École élémentaire publique neuve Saint Pierre,service,school,35
+2.3664947,48.8552285,École Maternelle,service,school,50.4
+2.3648093,48.8569463,École primaire privée Sainte-Geneviève du Marais,service,school,51.6
+2.3667794,48.8551213,École primaire Tournelles,service,school,35.5
+2.3642952,48.8568481,Effet j,shop,clothes,48.6
+2.3646878,48.8541057,Ekirok,shop,clothes,51.3
+2.3626994,48.8568667,Ekyog,shop,clothes,34.6
+2.3637966,48.8553812,ellia-artgallery,tourism,gallery,44.8
+2.3680929,48.8562001,Equinoxe,shop,photo,52.6
+2.3664009,48.8549856,Espace Sylvia Rielle,tourism,gallery,53.6
+2.3637273,48.8567029,Essential parfums,shop,perfumery,47.3
+2.3661784,48.8576658,EVA ALBARRAN,shop,art,34
+2.3630826,48.8543813,Famille Mary,shop,deli,33.7
+2.3628067,48.8567307,Fei Tea,shop,tea,34.9
+2.3659949,48.8537701,Flora,shop,leather,51.1
+2.3634632,48.8557445,Fontaine de Jarente,service,fountain,34.5
+2.363504,48.8542129,Fontaine Sully,service,cafe,49.5
+2.367446,48.8571471,Forêt forêt,service,cafe,34.5
+2.3634359,48.8566608,Frédéric Malle,shop,perfumery,48.9
+2.3641258,48.8539998,G20,shop,supermarket,53.1
+2.366692,48.8557542,Galerie 20 Vosges,shop,art,50.9
+2.3664876,48.856187,Galerie 26,shop,art,50.3
+2.3667206,48.855826,Galerie Artima,shop,art,50.9
+2.3662863,48.8562198,Galerie Artmundi,shop,art,50.3
+2.3642977,48.8552213,Galerie Atelier d'artistes,tourism,gallery,49.9
+2.3672164,48.8558384,Galerie Berthéas,tourism,gallery,50.8
+2.3666419,48.855635,Galerie de Medicis,shop,art,51.3
+2.3651492,48.8564057,Galerie du Marais,shop,art,49.8
+2.3673673,48.8553834,Galerie Eburne,shop,art,50.6
+2.3672277,48.855688,Galerie L'entrée des Artistes,shop,art,51.1
+2.363004,48.8551143,Galerie Marie Vitoux,tourism,gallery,52.7
+2.3646053,48.8558903,Galerie Michel Estades,shop,art,48.5
+2.3664407,48.8561949,Galerie Mickael Marciano,shop,art,50.3
+2.3634647,48.8556109,Galerie Thierry Marlat,shop,art,50.7
+2.3679313,48.8557719,Galerie Vieceli,tourism,gallery,57.7
+2.3643108,48.8574041,Garbo,shop,clothes,54
+2.3658146,48.8538205,Garrice,shop,shoes,51
+2.3636296,48.8567356,Gavilane,shop,jewelry,47.3
+2.3684274,48.8573215,Gooyigooyi,service,restaurant,37.2
+2.3635893,48.8566112,Granado,shop,perfumery,49.2
+2.3679602,48.8537389,Grande Brasserie,service,restaurant,35.4
+2.3633596,48.8568329,Guerlain,shop,perfumery,55.5
+2.3622978,48.8557879,Guzao,shop,pastry,35.4
+2.3654299,48.8535939,Halles Saint-Antoine,shop,greengrocer,34.7
+2.3674465,48.8569669,Harley-Davidson,shop,motorcycle,56.4
+2.3679152,48.8569524,Harley-Davidson,shop,motorcycle,60.2
+2.3627844,48.8572751,Henri IV,tourism,artwork,34.6
+2.3637713,48.8554988,Highlight Studio,shop,clothes,49.9
+2.3622736,48.8557451,Hortense,shop,clothes,35.4
+2.3645792,48.8541472,Hoso Basque,shop,pastry,49.7
+2.3664075,48.8546361,Hôtel Arnaud,historic,manor,35.5
+2.3675485,48.8539824,Hôtel Bastille Speria,tourism,hotel,34.8
+2.3628353,48.8570033,Hôtel Carnavalet,tourism,information,34.6
+2.3625198,48.8550826,Hôtel Caron,tourism,hotel,34.2
+2.3649732,48.854859,Hôtel Coulanges,historic,manor,46.9
+2.36677,48.855769,Hôtel d'Angennes de Rambouillet,historic,manor,50.9
+2.3667457,48.8555066,Hôtel d'Asfeldt,historic,manor,35.3
+2.3659702,48.8562783,Hôtel d'Espinoy et Pavillon de la Reine,historic,manor,50.9
+2.3644996,48.856022,Hôtel de Chabannes,historic,manor,49.2
+2.3640907,48.8553493,Hôtel de Chaulnes,historic,manor,34.6
+2.3667799,48.8556406,Hôtel de Clermont-Tonnerre,historic,manor,51.3
+2.3664799,48.8548713,Hôtel de Fourcy,historic,manor,35.6
+2.3652418,48.8544261,Hôtel de la Place des Vosges,tourism,hotel,49.4
+2.3644485,48.8550883,Hôtel de la Salle,historic,manor,53
+2.3658622,48.8535425,Hôtel de Mayenne,tourism,information,35
+2.3646909,48.8562206,Hôtel de Montbrun,historic,manor,52
+2.3647206,48.8549842,Hôtel de Montmorin,historic,manor,35.5
+2.3631895,48.8539603,Hôtel de Neuve,tourism,hotel,34.8
+2.3638126,48.854635,Hôtel de Sully,tourism,museum,34.3
+2.3664081,48.8563271,Hôtel de Tresmes,historic,manor,35.1
+2.3667263,48.8562354,Hôtel de Vitry,historic,manor,35.3
+2.3650307,48.856536,Hôtel du Cardinal de Richelieu,historic,manor,34.3
+2.3644472,48.8556856,Hôtel Dyel des Hameaux,historic,manor,49.4
+2.3656602,48.8548112,Hôtel Genou de Guiberville,historic,manor,50.4
+2.3632131,48.8555439,Hôtel Jeanne d'Arc,tourism,hotel,52.7
+2.3675799,48.8552974,Hôtel Mansart,historic,manor,35.6
+2.3643357,48.8559035,Hôtel Marchand,historic,manor,34.8
+2.3661288,48.8564346,Hôtel Pavillon de la reine,tourism,hotel,34.7
+2.364434,48.8554879,Hôtel Pierrard,historic,manor,50.3
+2.3624658,48.8552252,Hôtel Pratic,tourism,hotel,34.6
+2.3658968,48.8548332,Hôtel Regnouart,historic,manor,50.8
+2.3634743,48.8550844,Hôtel Turenne,tourism,hotel,54.4
+2.3631043,48.8571219,I7HI0,shop,clothes,34.3
+2.3686154,48.8565165,Ideal Work,shop,flooring,37.8
+2.365633,48.8572027,Ikat - objets du Japon,service,exhibition centre,53.9
+2.3683587,48.857608,Il Seguito,service,restaurant,37.9
+2.3651674,48.8539716,Jacadi,shop,clothes,50.1
+2.3652559,48.854584,Jacques & Selima,shop,optician,50.1
+2.365997,48.8562644,Jakobson Gallery,shop,art,50.9
+2.3664895,48.8577167,Janaïna Milheiro,service,training,33.9
+2.3667898,48.8573706,Jardin Arnaud Beltrame,leisure,park,34.8
+2.3622093,48.8568463,Jardin de l'hôtel-Lamoignon - Mark-Ashton,leisure,park,35.3
+2.364936,48.8537323,Jeff de Bruges,shop,chocolate,51.2
+2.3641096,48.8565885,Jimmy Fairly,shop,fashion accessories,48.8
+2.3634933,48.8567743,Jo Malone London,shop,cosmetics,47.3
+2.363249,48.855154,Joji,service,cafe,52.3
+2.3622435,48.8572831,JOLI,service,restaurant,34.9
+2.3679892,48.8557636,Jolis Crimes,shop,tattoo,57.7
+2.3648052,48.8540788,Jonak,shop,shoes,49.3
+2.3651122,48.8543328,Joseph Lakanal,historic,memorial,34.7
+2.3659327,48.8563704,Judy,service,cafe,34.8
+2.3636076,48.8556458,Julie B.,shop,hairdresser,50.7
+2.3631376,48.8543576,Julien de Savignac,shop,wine,33.7
+2.3646362,48.8564373,Juliette Has a Gun,shop,perfumery,51.3
+2.3663477,48.8536795,Juni Coffee,service,cafe,52.4
+2.3625817,48.8552064,Keko Momo,service,restaurant,52.6
+2.3685541,48.8542417,KFC,service,fast food,36.7
+2.3622403,48.8556539,Khao Thai,service,restaurant,35.4
+2.3633508,48.8566851,Kiehl's,shop,cosmetics,49.3
+2.3678545,48.8573367,Kitclope,shop,e-cigarette,37.8
+2.3643002,48.8554103,L'Ambroisie,service,restaurant,49.9
+2.367403,48.8558432,L'Ange 20,service,restaurant,49.7
+2.3674309,48.8542854,L'Area,service,restaurant,51.8
+2.3650261,48.8540284,L'Arsenal,service,cafe,49.7
+2.3631182,48.8567562,L'Artisan Parfumeur,shop,perfumery,34.5
+2.3637345,48.8565756,L'Atelier d'Amaya,shop,jewelry,51.1
+2.3678121,48.8575219,L'Atelier d'autrefois,shop,antiques,37.1
+2.3622653,48.8556947,L'atelier Parfum,shop,perfumery,35.4
+2.3680235,48.8564766,L'Auditorium parisien,shop,hifi,66
+2.3632412,48.8573215,L'éclaireur,shop,perfumery,34
+2.3642007,48.8565624,L'Escurial,service,cafe,49.8
+2.3622806,48.855428,L'Être Ange,service,restaurant,34.9
+2.3640381,48.8564794,L'Occitane,shop,cosmetics,47.7
+2.3682499,48.8534533,La Bastille,tourism,information,36.8
+2.3659133,48.85379,La Belle Lurette,shop,books,51
+2.3653546,48.8536186,La Belle Lurette Jeunesse,shop,books,34.7
+2.3687883,48.8557507,La Carte des Vins,shop,alcohol,37.9
+2.3646707,48.8537965,La cerise sur la pizza,service,fast food,51.2
+2.3623674,48.8540362,La Cerise sur la pizza,service,restaurant,34.5
+2.3648458,48.8542006,La Chamade,service,bar,49.6
+2.3670707,48.8575947,La Duchesse Aux Pieds Nus,craft,jeweller,34.4
+2.3635,48.857753,La Fontaine de la Charité,tourism,artwork,33.7
+2.3662275,48.8537595,La Herse d'Or,tourism,hotel,51
+2.3662669,48.8537966,La Herse d'Or,tourism,hotel,51
+2.3652772,48.8546269,La Maison du Kilim,shop,carpet,48.8
+2.3624856,48.8544993,La maison du Marais,shop,gift,34
+2.3652888,48.8546591,La Marotte,shop,gift,48.8
+2.3636757,48.8568974,La Mercerie Parisienne,shop,fabric,47.3
+2.3654699,48.8548999,La Place Royale,service,restaurant,50.2
+2.3630924,48.8549604,La Poissonnerie,shop,seafood,33.8
+2.365025,48.8546188,LAFAURIE,shop,clothes,51.9
+2.3671483,48.8560225,Laguiole du Marais,shop,weapons,35.1
+2.363126,48.8546409,Land&Monkeys,shop,bakery,54.4
+2.3677538,48.8577128,LCL,service,bank,36.5
+2.3623261,48.8558356,LDB,shop,clothes,35.4
+2.3674331,48.8567589,Le 58,shop,hairdresser,55
+2.3686073,48.856563,Le Barbier de Bastille,service,restaurant,37.7
+2.3630156,48.8553171,Le Bistrot de la Place,service,bar,52.5
+2.3625621,48.8543661,Le Bistrot Saint-Paul,service,cafe,34.1
+2.3649913,48.8545307,Le bone appart,service,cafe,52.8
+2.3651346,48.8542653,Le Cap Horn,service,restaurant,49.9
+2.3633,48.8552275,Le Chanvrier Français,shop,cannabis,52.4
+2.3623716,48.8543687,Le Cygne rose,shop,antiques,34.2
+2.3642844,48.8563457,Le kiosque de Paris,shop,kiosk,34.4
+2.3629747,48.8552642,Le Marché,service,restaurant,52.5
+2.3626474,48.8567656,Le Monde Sauvage,shop,interior decoration,34.8
+2.368457,48.8572283,Le Moyen Format,shop,camera,37.1
+2.3660498,48.8572887,Le Petit Marché,service,restaurant,50
+2.3672109,48.8558902,Le Photon des Vosges,shop,optician,50.7
+2.3624626,48.8563832,Le Piment Café,service,bar,35.2
+2.3641031,48.8559843,Le Rouge Français,shop,cosmetics,48.5
+2.3674439,48.8542099,Le Rusti,service,restaurant,52.1
+2.3630162,48.8548692,Le Seafood,service,restaurant,52
+2.3672137,48.8542358,Le Vanart',service,bar,54.1
+2.3678945,48.8571776,Le Visionnaire,shop,optician,38.1
+2.3665936,48.8554936,Le XVI,tourism,gallery,51.3
+2.3683973,48.8574345,Leica,shop,camera,37.2
+2.3643904,48.8554622,Lemaire,shop,leather,50.3
+2.3672412,48.8539416,Les Amoureuses,craft,winery,52.4
+2.3672392,48.8539414,Les Amoureuses,service,pub,52.4
+2.3672528,48.854,Les Amoureuses Bis,craft,winery,52.4
+2.3636309,48.8552987,Les Ateliers Auguste,shop,bag,55.5
+2.3630972,48.8557347,Les Bougresses,service,restaurant,45.9
+2.3670633,48.8537269,Les Coiffeurs de la Rue,shop,hairdresser,34.8
+2.3630366,48.855504,Les Gamins,service,restaurant,53.6
+2.3622998,48.8561018,Les georgettes,shop,jewelry,35.4
+2.3677903,48.8559408,Les jeunes heures,service,childcare,49.6
+2.3645936,48.8575285,Les Minimes,service,restaurant,34.3
+2.3627892,48.8566991,Les Nereides,shop,clothes,34.9
+2.366605,48.8576697,Les Petits Pots d'Alice,service,cafe,34.2
+2.3622218,48.8556198,Les Piplettes,shop,clothes,35.3
+2.3625372,48.8571743,Les Quatre Saisons,tourism,artwork,34.9
+2.3645643,48.8569801,Les Tournelles,tourism,hotel,51.5
+2.362326,48.8543299,Les Trois Chocolats,shop,chocolate,34.4
+2.366888,48.8568508,Liveli crèches,service,childcare,57
+2.3637997,48.8559336,Lolilol,shop,pastry,46.5
+2.3687411,48.8560242,Loops,shop,optician,37.7
+2.3655394,48.8556217,Louis XIII,tourism,artwork,36.1
+2.3656753,48.856604,Lycée des Francs-Bourgeois,service,school,34.6
+2.3627207,48.8576812,Lycée général Victor Hugo,service,school,34.4
+2.3664075,48.8546361,Lycée Théophile Gautier,service,school,35.5
+2.3626298,48.8549543,Lydia Voyages,shop,travel agency,33.9
+2.3645799,48.857135,M. Jacques,shop,bakery,56.3
+2.3646952,48.8562564,Ma Bourgogne,service,restaurant,51.9
+2.3658528,48.8539814,Ma Pince à Linge,shop,laundry,51
+2.3629027,48.8567963,MAC Cosmetics,shop,cosmetics,34.8
+2.366974,48.8576125,Macon et Lesquoy,shop,fashion accessories,34.3
+2.3651544,48.8536688,Mademoiselle Bio,shop,cosmetics,34.5
+2.3640176,48.8558551,Madluv,shop,clothes,46.4
+2.3644971,48.8535698,Magnum La Cave - Vins Bios Et Naturels,service,bar,35
+2.3683327,48.8551793,Mahabelly,service,restaurant,49
+2.3673841,48.8545138,mai's secrets,shop,beauty,51.2
+2.3639545,48.8571208,MAIF Social Club,service,arts centre,49.1
+2.3645869,48.8572614,Maison Baylé,shop,clothes,53.3
+2.3625663,48.8563003,Maison de thé,shop,tea,35.3
+2.3661358,48.854799,Maison de Victor Hugo,tourism,museum,51.3
+2.3674838,48.8562529,Maison des Initiatives Étudiantes,service,community centre,52.6
+2.3645826,48.8572037,Maison fragile,service,restaurant,56.3
+2.3687555,48.8559624,Maison Landemaine,shop,bakery,37.5
+2.3664283,48.8550593,Maison Tempsens,shop,perfumery,52.7
+2.3644024,48.8539074,Maison Verot,shop,butcher,53.2
+2.3629948,48.8569234,Maje,shop,clothes,34.6
+2.3638455,48.8565428,Majestic Filatures,shop,clothes,50.7
+2.3686817,48.8572892,Makinne,service,restaurant,35.7
+2.3627673,48.8566703,MAM,shop,jewelry,35
+2.3677218,48.853484,Manfield,shop,shoes,36
+2.3628528,48.8556807,Mangerie,service,restaurant,51.8
+2.3672318,48.8538727,MaPharmacie,service,pharmacy,34.8
+2.3641065,48.8563773,Marché de Turenne,shop,convenience,47.4
+2.3657203,48.8548641,Marciano Contemporary,tourism,gallery,50.4
+2.3669604,48.8571482,Marguo,tourism,gallery,51.6
+2.3628493,48.8551519,Marie Antoinette,shop,perfumery,53.2
+2.3673986,48.8557829,Mark Hachem,shop,art,49.7
+2.3661369,48.8562458,Mark Hachem,shop,art,50.9
+2.3686606,48.8573738,Marlone,shop,hairdresser,35.7
+2.3639179,48.8565175,Maroc Maroc,shop,cosmetics,48.5
+2.3632585,48.8548189,Martin C,shop,clothes,54.5
+2.3656338,48.8563182,Mendes Wood DM,shop,art,52.8
+2.3645903,48.8577371,Michel Rein,tourism,gallery,34.5
+2.3627531,48.8566369,Miel factory,shop,honey,50.5
+2.3625332,48.8545894,Miss Manon,shop,bakery,33.9
+2.3656454,48.8539929,Miyakodori,shop,shop,51.9
+2.3648792,48.853753,Modella,shop,shoes,51.2
+2.3633015,48.8542047,Monoprix,shop,supermarket,34.1
+2.3625925,48.8563463,Monsieur Poulet,shop,clothes,52.2
+2.3671697,48.8573457,Multi-Accueil Les Minimes,service,kindergarten,34.4
+2.3627161,48.8576819,Musée Carnavalet,tourism,museum,34.3
+2.3685934,48.8566128,Nail Lab,shop,beauty,37.7
+2.365294,48.8539449,Natalys,shop,clothes,50.1
+2.3639035,48.8540828,Naturalia,shop,supermarket,53.8
+2.3673442,48.8550961,Naya,leisure,fitness centre,35.7
+2.3639153,48.8535546,Neuve Saint-Pierre - Beautreillis,service,bicycle rental,35.2
+2.3653315,48.8563711,Next Street Gallery,tourism,gallery,52.2
+2.366003,48.853455,Nicolas,shop,alcohol,35.5
+2.3645612,48.85681,Nicolas,shop,alcohol,51.5
+2.3685355,48.8538867,Nigiri,service,restaurant,35.9
+2.3686979,48.8561836,Nina Dalle,shop,pet grooming,38
+2.3624996,48.856929,Nina Jacob,shop,clothes,34.9
+2.3642741,48.8567847,Nina Kendosa,shop,clothes,48.6
+2.3638992,48.8560031,No Mad,shop,clothes,34.9
+2.3625713,48.8548528,Nostre,service,restaurant,34
+2.3672038,48.8543853,not yoga,leisure,fitness centre,53.7
+2.3663912,48.8574733,Notre café,service,cafe,45.6
+2.3656196,48.8573373,Novela Cuba,shop,travel agency,53.8
+2.366652,48.853617,O'CD,shop,music,34.9
+2.3636322,48.8556768,Oca,shop,jewelry,50.7
+2.3639792,48.8543373,Oh Falafel du Liban,service,fast food,48.6
+2.3674648,48.8537326,Opéra BD,shop,books,35.1
+2.3665596,48.8536317,Optique des Vosges,shop,optician,34.9
+2.3622323,48.8550038,Or en Cash,shop,gold buyer,34.5
+2.3662358,48.8537061,Ouilockers,service,luggage locker,51
+2.3638838,48.8566508,Pablo,shop,clothes,47.8
+2.3645375,48.8565374,PAIN de SUCRE,shop,clothes,50.5
+2.3645888,48.8573538,Palenzo,shop,clothes,53.3
+2.3653428,48.8547836,Par hasard,shop,interior decoration,48.8
+2.3647408,48.8540886,Paris hair bar,shop,hairdresser,49.3
+2.3685092,48.8568361,Partea,service,cafe,37.4
+2.3633576,48.8552955,Pasta Linea,service,fast food,52.7
+2.3622923,48.8546743,Paul,shop,bakery,34
+2.3682487,48.8555828,Paul Beuscher,shop,musical instrument,55
+2.3682259,48.8556432,Paul Beuscher,shop,musical instrument,59.5
+2.3652795,48.8549527,Pavillon du Roi,historic,manor,52.6
+2.3641539,48.8542729,Pearl International Paris,shop,jewelry,51.3
+2.3653565,48.854823,Pedone,service,ice cream,48.8
+2.3685097,48.8545685,Pedra Alta,service,restaurant,37.1
+2.3623612,48.8546474,Pépite,shop,jewelry,33.9
+2.367559,48.8559627,Peterhof,shop,gift,49.6
+2.3640237,48.8566145,Petit Bateau,shop,clothes,47.8
+2.3656033,48.8535577,Pharmacie Battino-Borgel,service,pharmacy,34.8
+2.368539,48.8569157,Pharmacie Belda,service,pharmacy,37
+2.368565,48.8540855,Pharmacie Centrale de la Bastille,service,pharmacy,36.4
+2.3642921,48.8569223,Pharmacie Meyer Pointsot,service,pharmacy,47.5
+2.3632625,48.854295,Pharmacie Saint-Paul,service,pharmacy,33.9
+2.3680668,48.8563036,Phileo,shop,shoes,52.6
+2.3645881,48.8577082,Philippe Olivier,shop,florist,34.5
+2.3650089,48.8537117,Phone Man,shop,photo,51.2
+2.3654404,48.8539175,Picard,shop,frozen food,50.7
+2.3634022,48.8565219,Piscine,shop,clothes,49.2
+2.3644252,48.8555345,Pourchet,shop,bag,50.3
+2.363771,48.8541343,Primeur du Marais,shop,greengrocer,54.2
+2.368561,48.8540131,Prost,service,restaurant,36.2
+2.3674121,48.8562253,Radio Campus Paris,service,studio,52.6
+2.3678227,48.8574741,Rapid'Market,shop,convenience,37.4
+2.3687642,48.856978,Raton Buveur,service,pub,35.9
+2.3685064,48.854639,Raz Shop,shop,convenience,37.1
+2.3679905,48.855873,Respiro,shop,art,37.3
+2.3679571,48.8544888,Restaurant H,service,restaurant,56.8
+2.3634349,48.8554035,Retouches,craft,dressmaker,52.8
+2.3685298,48.8543129,Rock Hair,shop,hairdresser,36.8
+2.3640565,48.8559082,Rouje,shop,clothes,48.5
+2.3674685,48.8576159,Roulés Boulés,shop,bakery,34.5
+2.3679401,48.856828,Royal Enfied Paris Bastille,shop,motorcycle,60.2
+2.368522,48.854392,Royal Enfield,shop,vacant,36.8
+2.3645354,48.8564706,Royal Turenne,service,cafe,50.5
+2.3686779,48.85627,Ruyi Studio,leisure,fitness centre,38
+2.364595,48.855972,Rynshu,shop,clothes,49.2
+2.3639806,48.856495,Sakaré,shop,perfumery,47.7
+2.3629448,48.855773,Salento Marais,service,restaurant,45.9
+2.3626704,48.8564577,Sandro Outlet,shop,clothes,35
+2.3645633,48.8568677,Sarah Pacini,shop,clothes,51.5
+2.3626271,48.8568961,Satellite,shop,jewelry,34.7
+2.3674029,48.8544362,Saveurs d'Atika,service,restaurant,51.2
+2.3645457,48.8566278,Savonnerie Marius Fabre - Paris Le Marais,shop,chemist,51.2
+2.3666252,48.8561637,Serpent à Plume,service,restaurant,51.7
+2.3622262,48.8539463,Shinjuku Sushi,service,restaurant,34.6
+2.363406,48.8553698,Shiva,craft,cleaning,52.8
+2.366146,48.853445,Sicile & co,shop,deli,35.4
+2.3650054,48.8545621,Sipetit Paris,shop,clothes,52.8
+2.3673687,48.854687,Sissi's corner,shop,clothes,52.9
+2.363523,48.8566297,SkinCeuticals,shop,cosmetics,48.9
+2.3668414,48.8576317,Société Choletaise de Fabrication,service,training,34.4
+2.3644665,48.8538346,Société Générale,service,bank,44.7
+2.3623317,48.856157,Soeur,shop,clothes,35.4
+2.36232,48.8540516,Space invader,tourism,artwork,34.6
+2.3679295,48.8568712,Speed Wear,shop,clothes,60.2
+2.3655435,48.8556164,Square Louis-XIII,tourism,attraction,36.1
+2.3671165,48.853556,Statue de Beaumarchais,tourism,artwork,35.2
+2.3626426,48.857134,Statue de Louis XIV,tourism,artwork,34.8
+2.3624454,48.8544579,Subway,service,fast food,34.1
+2.3644382,48.8541894,Sud * express,shop,clothes,50.9
+2.3643265,48.8542739,Sully Hôtel,tourism,hotel,49.6
+2.3679942,48.8566156,Surface Coaching Sportif,leisure,fitness centre,52.7
+2.3629423,48.8544448,Sushi Wasabi,service,restaurant,33.4
+2.363266,48.8567074,Swatch,shop,watches,49.8
+2.3665311,48.8553705,Synagogue Charles Liché,service,place of worship,45.7
+2.3668811,48.8553095,Synagogue de la rue des Tournelles,service,place of worship,45.7
+2.3649288,48.8574478,T'Cup,service,cafe,52.6
+2.3640414,48.8562829,Tabac des Vosges,shop,tobacco,47.9
+2.3680421,48.855753,Tam Tam dans la Ville,shop,jewelry,57.7
+2.3661896,48.8534647,Temple Sainte-Marie,tourism,information,35.3
+2.3623334,48.8549716,Tentation,shop,shoes,34.4
+2.3683168,48.8553401,Terres de Café,shop,coffee,49.7
+2.3681748,48.8559327,The Brooklyn Pizzeria,service,restaurant,52.7
+2.3674603,48.8577614,The coffee,service,cafe,34.4
+2.3640554,48.8543101,The King of Frip,shop,clothes,48.6
+2.3647291,48.8564231,The Kooples,shop,clothes,51
+2.3626966,48.8550587,The Pub,service,bar,53.4
+2.3626052,48.8549192,The Vintage Lovers,shop,second hand,34
+2.3623043,48.8560697,Théâtre du Marais,historic,memorial,35.4
+2.3643088,48.8534375,Théâtre Espace Marais,service,theatre,35.1
+2.3650854,48.8541721,Tiramisserie,shop,pastry,49.4
+2.3673568,48.8549498,Tornello,service,restaurant,52.8
+2.3656175,48.8538836,Tranché,shop,bakery,51.9
+2.3645457,48.8566891,Twinset,shop,clothes,51.2
+2.3649392,48.8544339,Ubu Galerie,shop,jewelry,50.6
+2.3623869,48.8559559,UpCycled,shop,bicycle,35.6
+2.3642898,48.8567142,Venice,shop,jewelry,49.2
+2.3680658,48.8542775,Veranu Atelier de Coiffure,shop,hairdresser,35.6
+2.3679483,48.8558892,Vestiaire Parisiennes,shop,clothes,52.7
+2.3624246,48.8575302,Victoire de la fontaine du Palmier,tourism,artwork,34.6
+2.3643754,48.8536926,Vins des Pyrénées,service,restaurant,34.8
+2.3626621,48.8550024,Wrap Stories,service,fast food,53.4
+2.3642972,48.8570781,XOOS,shop,clothes,47.5
+2.3635571,48.8555747,Yak&Yeti,shop,clothes,50.7
+2.3637638,48.8568661,Yellow Corner,shop,art,47.3
+2.3673919,48.8547283,Yellow Tucan,service,cafe,52.9
+2.3650417,48.8541079,Yi'ness,shop,clothes,51.4
+2.3678938,48.857133,Yoga Searcher,shop,clothes,37.8
+2.3643336,48.8562216,Zadig & Voltaire,shop,clothes,54.5
+2.3655663,48.8538923,Zapa,shop,clothes,51.9

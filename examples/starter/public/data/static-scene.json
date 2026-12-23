@@ -1,0 +1,236 @@
+{
+  "creatorId": "anon",
+  "editors": [
+    "anon"
+  ],
+  "id": "platformer-demo",
+  "components": {
+    "vrm-anims": {
+      "name": "VRM Animations",
+      "kit": "cyber",
+      "id": "vrm-anims",
+      "type": "vrm-anims",
+      "_version": 1725904926656,
+      "url": null,
+      "anims": {}
+    },
+    "fog": {
+      "name": "Fog",
+      "id": "fog",
+      "fadeColor": "#87CEEB",
+      "kit": "cyber",
+      "near": 50,
+      "type": "fog",
+      "enabled": true,
+      "far": 2059,
+      "_version": 1769954164106
+    },
+    "background": {
+      "name": "Background",
+      "id": "background",
+      "kit": "cyber",
+      "type": "background",
+      "options": {
+        "type": "image",
+        "color": "#87CEEB",
+        "skyOpts": {
+          "elevation": 2,
+          "turbidity": 4,
+          "mieCoefficient": 0.005,
+          "rayleigh": 3,
+          "azimuth": 180,
+          "mieDirectionalG": 0.07
+        },
+        "imageId": "day"
+      },
+      "_version": 1772123695767
+    },
+    "envmap": {
+      "name": "Environment Map",
+      "id": "envmap",
+      "kit": "cyber",
+      "type": "envmap",
+      "options": {
+        "type": "image",
+        "imageId": "studio",
+        "imageFormat": "hdr",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_version": 1769528679378
+    },
+    "lighting": {
+      "name": "Lighting",
+      "id": "lighting",
+      "intensity": 1,
+      "lightDirection": {
+        "x": 0.5,
+        "y": -1,
+        "z": 0.5
+      },
+      "lightPosition": {
+        "x": 50,
+        "y": 100,
+        "z": 50
+      },
+      "size": 100,
+      "far": 200,
+      "kit": "cyber",
+      "bias": -0.001,
+      "near": 1,
+      "type": "lighting",
+      "_version": 1769775851149,
+      "enabled": true
+    },
+    "Player": {
+      "name": "Player",
+      "id": "Player",
+      "type": "avatar",
+      "kit": "cyber",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 1.6960369922133703e-16,
+        "y": 0,
+        "z": -3.5068231544738513e-17
+      },
+      "scale": {
+        "x": 0.71,
+        "y": 0.71,
+        "z": 0.71
+      },
+      "plugins": [],
+      "renderMode": "default",
+      "useCpuAnimation": true,
+      "script": {
+        "_isPlayer": true,
+        "identifier": "player"
+      },
+      "collider": {
+        "enabled": true,
+        "rigidbodyType": "PLAYER",
+        "colliderType": "CAPSULE"
+      },
+      "_version": 1772805483736,
+      "url": "/engine-assets/vrms/courier.vrm",
+      "picture": "",
+      "awaitAvatarLoading": true,
+      "awaitPictureLoading": true,
+      "awaitLoaderThrottle": 0,
+      "text": "",
+      "nameDisplayWithPicture": true,
+      "animation": "IDLE",
+      "opacity": 1,
+      "ignoreLOD": false
+    },
+    "postprocessing": {
+      "name": "Post Processing",
+      "type": "postprocessing",
+      "id": "postprocessing",
+      "kit": "cyber",
+      "enabled": false,
+      "postProType": "Bloom",
+      "bloomOpts": {
+        "threshold": 0.75,
+        "smoothing": 0.29,
+        "intensity": 0.6,
+        "radius": 0.7,
+        "color": "#ffffff"
+      },
+      "_version": 1770216269718,
+      "lutOpts": {
+        "image": {
+          "id": "hudson",
+          "name": "hudson",
+          "image": "/engine-assets/previews/lutmaps/hudson.jpg",
+          "path": "/engine-assets/lutmaps/hudson.png"
+        }
+      },
+      "tvOpts": {
+        "amount": 1,
+        "strength": 1,
+        "glitchRatio": 0.2,
+        "speed": 1,
+        "vignetteFallOff": 0,
+        "vignetteStrength": 1
+      },
+      "trippyOpts": {
+        "speed": 0.1
+      }
+    },
+    "terrain-1769954061436": {
+      "type": "terrain",
+      "id": "terrain-1769954061436",
+      "kit": "cyber",
+      "position": {
+        "x": -0.0144,
+        "y": 0,
+        "z": 3.0649
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1000,
+        "y": 150,
+        "z": 1000
+      },
+      "color": "#bbbbbb",
+      "noiseEnabled": false,
+      "definition": 100,
+      "seed": 4321,
+      "noiseDomain": 5,
+      "smoothCenter": 0.5,
+      "smoothLength": 0.1,
+      "islandSmooth": 1,
+      "islandLength": 0.1,
+      "innerRadius": 0,
+      "textureOpts": {
+        "id": "grid",
+        "name": "Grid",
+        "image": "/engine-assets/previews/terrain/grid.jpg",
+        "path": "/engine-assets/terrain/grid.jpg",
+        "format": ".jpg"
+      },
+      "tiles": 20,
+      "mode": "texture",
+      "shader": "grid",
+      "shape": "plane",
+      "griddiv": 180,
+      "lineWidth": 0.5,
+      "gridColor": "#000000",
+      "edgeTransition": 5,
+      "noTileDisplacement": 1,
+      "smoothAngle": 0.7,
+      "visibleOnOcclusion": true,
+      "textureSideOpts": {
+        "id": "grass",
+        "name": "Grass",
+        "image": "/engine-assets/previews/terrain/grass.jpg",
+        "path": "/engine-assets/terrain/grass.jpg",
+        "format": ".jpg"
+      },
+      "collider": {
+        "enabled": true,
+        "rigidbodyType": "FIXED",
+        "colliderType": "MESH"
+      },
+      "_meta": {
+        "placeholderId": null
+      },
+      "_version": 1772804327249,
+      "receiveShadow": true
+    }
+  },
+  "params": {},
+  "createdAt": 1768925468915,
+  "updatedAt": 1772805484260
+}

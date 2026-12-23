@@ -1,0 +1,437 @@
+{
+  "creatorId": "anon",
+  "editors": [
+    "anon"
+  ],
+  "id": "district",
+  "components": {
+    "vrm-anims": {
+      "name": "VRM Animations",
+      "kit": "cyber",
+      "id": "vrm-anims",
+      "type": "vrm-anims",
+      "_version": 1725904926656,
+      "url": null,
+      "anims": {}
+    },
+    "fog": {
+      "name": "Fog",
+      "id": "fog",
+      "fadeColor": "#c9d8e8",
+      "kit": "cyber",
+      "near": 120,
+      "type": "fog",
+      "enabled": true,
+      "far": 1400,
+      "_version": 1769954164106
+    },
+    "background": {
+      "name": "Background",
+      "id": "background",
+      "kit": "cyber",
+      "type": "background",
+      "options": {
+        "type": "image",
+        "imageId": "day"
+      },
+      "_version": 1772123695767
+    },
+    "envmap": {
+      "name": "Environment Map",
+      "id": "envmap",
+      "kit": "cyber",
+      "type": "envmap",
+      "options": {
+        "type": "image",
+        "imageId": "fields",
+        "imageFormat": "hdr",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_version": 1769528679378
+    },
+    "lighting": {
+      "name": "Lighting",
+      "id": "lighting",
+      "intensity": 1,
+      "lightDirection": {
+        "x": -0.6,
+        "y": -0.6,
+        "z": -0.5
+      },
+      "lightPosition": {
+        "x": 360,
+        "y": 360,
+        "z": 300
+      },
+      "size": 480,
+      "far": 1000,
+      "kit": "cyber",
+      "bias": -0.0008,
+      "near": 200,
+      "type": "lighting",
+      "_version": 1769775851149,
+      "enabled": true
+    },
+    "Player": {
+      "name": "Player",
+      "id": "Player",
+      "type": "avatar",
+      "kit": "cyber",
+      "position": {
+        "x": 8,
+        "y": 0.2,
+        "z": -30
+      },
+      "rotation": {
+        "x": 1.6960369922133703e-16,
+        "y": 0,
+        "z": -3.5068231544738513e-17
+      },
+      "scale": {
+        "x": 0.71,
+        "y": 0.71,
+        "z": 0.71
+      },
+      "plugins": [],
+      "renderMode": "default",
+      "useCpuAnimation": true,
+      "script": {
+        "_isPlayer": true,
+        "identifier": "player"
+      },
+      "collider": {
+        "enabled": true,
+        "rigidbodyType": "PLAYER",
+        "colliderType": "CAPSULE"
+      },
+      "_version": 1772805483736,
+      "url": "/engine-assets/vrms/courier.vrm",
+      "picture": "",
+      "awaitAvatarLoading": true,
+      "awaitPictureLoading": true,
+      "awaitLoaderThrottle": 0,
+      "text": "",
+      "nameDisplayWithPicture": true,
+      "animation": "IDLE",
+      "opacity": 1,
+      "ignoreLOD": false
+    },
+    "postprocessing": {
+      "name": "Post Processing",
+      "type": "postprocessing",
+      "id": "postprocessing",
+      "kit": "cyber",
+      "enabled": false,
+      "postProType": "Bloom",
+      "bloomOpts": {
+        "threshold": 0.75,
+        "smoothing": 0.29,
+        "intensity": 0.6,
+        "radius": 0.7,
+        "color": "#ffffff"
+      },
+      "_version": 1770216269718
+    },
+    "ground": {
+      "id": "ground",
+      "type": "model",
+      "kit": "cyber",
+      "name": "Ground and streets",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "url": "/worlds/district/ground.glb",
+      "mime_type": "model/gltf-binary",
+      "renderMode": "default",
+      "opacity": 1,
+      "envmap": "scene",
+      "envmapIntensity": 1,
+      "enableAnimation": false,
+      "animations": {},
+      "center": false
+    },
+    "buildings": {
+      "id": "buildings",
+      "type": "model",
+      "kit": "cyber",
+      "name": "Buildings",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "url": "/worlds/district/buildings.glb",
+      "mime_type": "model/gltf-binary",
+      "renderMode": "default",
+      "opacity": 1,
+      "envmap": "scene",
+      "envmapIntensity": 1,
+      "enableAnimation": false,
+      "animations": {},
+      "center": false
+    },
+    "trees": {
+      "id": "trees",
+      "type": "model",
+      "kit": "cyber",
+      "name": "Trees",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "url": "/worlds/district/trees.glb",
+      "mime_type": "model/gltf-binary",
+      "renderMode": "default",
+      "opacity": 1,
+      "envmap": "scene",
+      "envmapIntensity": 1,
+      "enableAnimation": false,
+      "animations": {},
+      "center": false
+    },
+    "collision": {
+      "id": "collision",
+      "type": "model",
+      "kit": "cyber",
+      "name": "Collision",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "url": "/worlds/district/collision.glb",
+      "mime_type": "model/gltf-binary",
+      "renderMode": "default",
+      "opacity": 0,
+      "envmap": "scene",
+      "envmapIntensity": 1,
+      "enableAnimation": false,
+      "animations": {},
+      "center": false,
+      "useTransparency": true,
+      "collider": {
+        "enabled": true,
+        "rigidbodyType": "FIXED",
+        "colliderType": "MESH"
+      }
+    },
+    "geo": {
+      "id": "geo",
+      "type": "geo-reference",
+      "kit": "cyber",
+      "name": "Place des Vosges, Paris",
+      "lat": 48.8556,
+      "lon": 2.3655,
+      "altitude": 35.95,
+      "heading": 0,
+      "timeZone": "Europe/Paris",
+      "heights": "/worlds/district/heights.json"
+    },
+    "sun": {
+      "id": "sun",
+      "type": "sun",
+      "kit": "cyber",
+      "name": "Sun",
+      "date": "2026-06-21",
+      "time": 17,
+      "playing": false,
+      "speed": 0.5,
+      "shadows": true,
+      "sky": true
+    },
+    "layer-buildings": {
+      "id": "layer-buildings",
+      "type": "data-layer",
+      "kit": "cyber",
+      "name": "Buildings: year built",
+      "url": "/worlds/district/layers/buildings.geojson",
+      "property": "year_built",
+      "color": "#3f8cff",
+      "ramp": "viridis",
+      "classes": 6,
+      "method": "quantile",
+      "heightProperty": "height_m",
+      "heightScale": 1,
+      "baseProperty": "ground_alt_m",
+      "size": 2,
+      "opacity": 1,
+      "visible": false,
+      "labelProperty": "name",
+      "unit": "year built",
+      "replaces": "buildings"
+    },
+    "layer-trees": {
+      "id": "layer-trees",
+      "type": "data-layer",
+      "kit": "cyber",
+      "name": "Street and park trees",
+      "url": "/worlds/district/layers/trees.geojson",
+      "property": "height_m",
+      "color": "#3f8cff",
+      "ramp": "greens",
+      "classes": 4,
+      "method": "quantile",
+      "heightProperty": "height_m",
+      "heightScale": 1,
+      "baseProperty": "",
+      "size": 3,
+      "opacity": 1,
+      "visible": false,
+      "labelProperty": "",
+      "unit": "metres high",
+      "replaces": "trees"
+    },
+    "layer-streets": {
+      "id": "layer-streets",
+      "type": "data-layer",
+      "kit": "cyber",
+      "name": "Streets: width",
+      "url": "/worlds/district/layers/streets.geojson",
+      "property": "width_m",
+      "color": "#3f8cff",
+      "ramp": "blues",
+      "classes": 5,
+      "method": "quantile",
+      "heightProperty": "",
+      "heightScale": 1,
+      "baseProperty": "",
+      "size": 4,
+      "opacity": 1,
+      "visible": false,
+      "labelProperty": "name",
+      "unit": "metres wide",
+      "replaces": ""
+    },
+    "layer-places": {
+      "id": "layer-places",
+      "type": "data-layer",
+      "kit": "cyber",
+      "name": "Shops and places",
+      "url": "/worlds/district/layers/places.csv",
+      "property": "group",
+      "color": "#3f8cff",
+      "ramp": "categories",
+      "classes": 5,
+      "method": "category",
+      "heightProperty": "",
+      "heightScale": 1,
+      "baseProperty": "top_alt_m",
+      "size": 3,
+      "opacity": 1,
+      "visible": false,
+      "labelProperty": "name",
+      "unit": "kind of place",
+      "replaces": ""
+    },
+    "layer-population": {
+      "id": "layer-population",
+      "type": "data-layer",
+      "kit": "cyber",
+      "name": "Residents per km2 (100 m cells)",
+      "url": "/worlds/district/layers/population.geojson",
+      "property": "residents_per_km2",
+      "color": "#3f8cff",
+      "ramp": "heat",
+      "classes": 5,
+      "method": "quantile",
+      "heightProperty": "",
+      "heightScale": 1,
+      "baseProperty": "map_alt_m",
+      "size": 2,
+      "opacity": 0.4,
+      "visible": false,
+      "labelProperty": "",
+      "unit": "residents per km2, 2025",
+      "replaces": ""
+    },
+    "street-life": {
+      "id": "street-life",
+      "type": "street-life",
+      "kit": "cyber",
+      "name": "People and cars",
+      "url": "/worlds/district/street-life.json",
+      "visible": true,
+      "withLayer": "layer-population",
+      "amount": 0.45
+    },
+    "portal-start": {
+      "id": "portal-start",
+      "type": "portal",
+      "kit": "cyber",
+      "name": "Start",
+      "position": {
+        "x": 8,
+        "y": 0.1,
+        "z": -30
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "p_name": "Start",
+      "image": "",
+      "slug": "",
+      "cooldown": 1500,
+      "radius": 1,
+      "color": "#00ffff",
+      "opacity": 0,
+      "display": false
+    }
+  },
+  "params": {},
+  "createdAt": 1768925468915,
+  "updatedAt": 1798029084811
+}

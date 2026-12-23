@@ -1,0 +1,45 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true,
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "strict": false,
+    "strictNullChecks": false,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@reliefjs/engine": ["../../packages/engine/src/index.ts"],
+      "@reliefjs/engine/*": ["../../packages/engine/src/*"],
+      "@reliefjs/engine-edit": ["../../packages/engine-edit/src/index.ts"],
+      "@reliefjs/engine-edit/*": ["../../packages/engine-edit/src/*"],
+      "@reliefjs/studio": ["../../packages/studio/src/index.ts"],
+      "@reliefjs/studio/*": ["../../packages/studio/src/*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "shared/**/*.ts",
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules", "server"]
+}

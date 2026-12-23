@@ -1,0 +1,17 @@
+{
+  "lat": 48.8556,
+  "lon": 2.3655,
+  "altitude": 35.95,
+  "timeZone": "Europe/Paris",
+  "radius_m": 220,
+  "extracted": "2026-12-23",
+  "credit": [
+    "Buildings: © IGN BD TOPO – Licence Ouverte Etalab 2.0",
+    "Terrain: © IGN RGE ALTI – Licence Ouverte Etalab 2.0",
+    "Imagery: © IGN BD ORTHO – Licence Ouverte Etalab 2.0",
+    "Water & vegetation: © IGN BD TOPO – Licence Ouverte Etalab 2.0",
+    "Water & vegetation: OpenStreetMap data from OpenFreeMap vector tiles (OpenMapTiles schema) – © OpenStreetMap contributors (ODbL)",
+    "Roads: © IGN BD TOPO – Licence Ouverte Etalab 2.0",
+    "Railways: OpenStreetMap data from OpenFreeMap vector tiles (OpenMapTiles schema) – © OpenStreetMap contributors (ODbL)"
+  ]
+}

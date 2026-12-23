@@ -1,0 +1,953 @@
+{
+  "creatorId": "anon",
+  "editors": [
+    "anon"
+  ],
+  "id": "demo-world",
+  "components": {
+    "vrm-anims": {
+      "name": "VRM Animations",
+      "kit": "cyber",
+      "id": "vrm-anims",
+      "type": "vrm-anims",
+      "_version": 1725904926656,
+      "url": null,
+      "anims": {}
+    },
+    "fog": {
+      "name": "Fog",
+      "id": "fog",
+      "fadeColor": "#2a2740",
+      "kit": "cyber",
+      "near": 60,
+      "type": "fog",
+      "enabled": true,
+      "far": 650,
+      "_version": 1769954164106
+    },
+    "background": {
+      "name": "Background",
+      "id": "background",
+      "kit": "cyber",
+      "type": "background",
+      "options": {
+        "type": "image",
+        "imageId": "night"
+      },
+      "_version": 1772123695767
+    },
+    "envmap": {
+      "name": "Environment Map",
+      "id": "envmap",
+      "kit": "cyber",
+      "type": "envmap",
+      "options": {
+        "type": "image",
+        "imageId": "studio",
+        "imageFormat": "hdr",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "_version": 1769528679378
+    },
+    "lighting": {
+      "name": "Lighting",
+      "id": "lighting",
+      "intensity": 1,
+      "lightDirection": {
+        "x": 0.5,
+        "y": -1,
+        "z": 0.5
+      },
+      "lightPosition": {
+        "x": 50,
+        "y": 100,
+        "z": 50
+      },
+      "size": 100,
+      "far": 200,
+      "kit": "cyber",
+      "bias": -0.001,
+      "near": 1,
+      "type": "lighting",
+      "_version": 1769775851149,
+      "enabled": true
+    },
+    "Player": {
+      "name": "Player",
+      "id": "Player",
+      "type": "avatar",
+      "kit": "cyber",
+      "position": {
+        "x": 0,
+        "y": 0.05,
+        "z": 15
+      },
+      "rotation": {
+        "x": 1.6960369922133703e-16,
+        "y": 0,
+        "z": -3.5068231544738513e-17
+      },
+      "scale": {
+        "x": 0.71,
+        "y": 0.71,
+        "z": 0.71
+      },
+      "plugins": [],
+      "renderMode": "default",
+      "useCpuAnimation": true,
+      "script": {
+        "_isPlayer": true,
+        "identifier": "player"
+      },
+      "collider": {
+        "enabled": true,
+        "rigidbodyType": "PLAYER",
+        "colliderType": "CAPSULE"
+      },
+      "_version": 1772805483736,
+      "url": "/engine-assets/vrms/courier.vrm",
+      "picture": "",
+      "awaitAvatarLoading": true,
+      "awaitPictureLoading": true,
+      "awaitLoaderThrottle": 0,
+      "text": "",
+      "nameDisplayWithPicture": true,
+      "animation": "IDLE",
+      "opacity": 1,
+      "ignoreLOD": false
+    },
+    "postprocessing": {
+      "name": "Post Processing",
+      "type": "postprocessing",
+      "id": "postprocessing",
+      "kit": "cyber",
+      "enabled": false,
+      "postProType": "Bloom",
+      "bloomOpts": {
+        "threshold": 0.75,
+        "smoothing": 0.29,
+        "intensity": 0.6,
+        "radius": 0.7,
+        "color": "#ffffff"
+      },
+      "_version": 1770216269718,
+      "lutOpts": {
+        "image": {
+          "id": "hudson",
+          "name": "hudson",
+          "image": "/engine-assets/previews/lutmaps/hudson.jpg",
+          "path": "/engine-assets/lutmaps/hudson.png"
+        }
+      },
+      "tvOpts": {
+        "amount": 1,
+        "strength": 1,
+        "glitchRatio": 0.2,
+        "speed": 1,
+        "vignetteFallOff": 0,
+        "vignetteStrength": 1
+      },
+      "trippyOpts": {
+        "speed": 0.1
+      }
+    },
+    "street": {
+      "id": "street",
+      "type": "model",
+      "kit": "cyber",
+      "name": "street",
+      "position": {
+        "x": -0.425,
+        "y": 0.255,
+        "z": -7.312
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.85,
+        "y": 0.85,
+        "z": 0.85
+      },
+      "url": "/assets/street/street.glb",
+      "mime_type": "model/gltf-binary",
+      "renderMode": "default",
+      "opacity": 1,
+      "envmap": "scene",
+      "envmapIntensity": 1,
+      "enableAnimation": false,
+      "animations": {},
+      "center": false
+    },
+    "street-people": {
+      "id": "street-people",
+      "type": "model",
+      "kit": "cyber",
+      "name": "street-people",
+      "position": {
+        "x": -0.425,
+        "y": 0.255,
+        "z": -7.312
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.85,
+        "y": 0.85,
+        "z": 0.85
+      },
+      "url": "/assets/street/street-people.glb",
+      "mime_type": "model/gltf-binary",
+      "renderMode": "default",
+      "opacity": 1,
+      "envmap": "scene",
+      "envmapIntensity": 1,
+      "enableAnimation": true,
+      "animations": {
+        "Scene": true
+      },
+      "center": false
+    },
+    "street-collision": {
+      "id": "street-collision",
+      "type": "model",
+      "kit": "cyber",
+      "name": "street-collision",
+      "position": {
+        "x": -0.425,
+        "y": 0.255,
+        "z": -7.312
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.5707963267948966,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.85,
+        "y": 0.85,
+        "z": 0.85
+      },
+      "url": "/assets/street/street-collision.glb",
+      "mime_type": "model/gltf-binary",
+      "renderMode": "default",
+      "opacity": 0,
+      "envmap": "scene",
+      "envmapIntensity": 1,
+      "enableAnimation": false,
+      "animations": {},
+      "center": false,
+      "useTransparency": true,
+      "collider": {
+        "enabled": true,
+        "rigidbodyType": "FIXED",
+        "colliderType": "MESH"
+      }
+    },
+    "street-sofa-0": {
+      "id": "street-sofa-0",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": 2.348,
+        "y": 0.459,
+        "z": 18.07
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.119,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "street-sofa-1": {
+      "id": "street-sofa-1",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": 1.369,
+        "y": 0.459,
+        "z": 18.188
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.119,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "room-sofa-0": {
+      "id": "room-sofa-0",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": -3.612,
+        "y": 0.476,
+        "z": 12.688
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "room-sofa-1": {
+      "id": "room-sofa-1",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": -4.547,
+        "y": 0.476,
+        "z": 12.688
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "roof-sofa-0": {
+      "id": "roof-sofa-0",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": 7.506,
+        "y": 13.209,
+        "z": 12.875
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.571,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "roof-sofa-1": {
+      "id": "roof-sofa-1",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": 7.506,
+        "y": 13.209,
+        "z": 13.895
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.571,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "pool-chair-0": {
+      "id": "pool-chair-0",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": 19.593,
+        "y": 8.67,
+        "z": 20.44
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.571,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "pool-chair-1": {
+      "id": "pool-chair-1",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": 19.593,
+        "y": 8.67,
+        "z": 22.565
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.571,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "pool-chair-2": {
+      "id": "pool-chair-2",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": 19.593,
+        "y": 8.67,
+        "z": 24.69
+      },
+      "rotation": {
+        "x": 0,
+        "y": 1.571,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "bar-stool-0": {
+      "id": "bar-stool-0",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": 14.28,
+        "y": 7.914,
+        "z": -36.085
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.571,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "bar-stool-1": {
+      "id": "bar-stool-1",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": 14.28,
+        "y": 7.914,
+        "z": -35.065
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.571,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "bar-stool-2": {
+      "id": "bar-stool-2",
+      "type": "seat",
+      "kit": "cyber",
+      "name": "Seat",
+      "position": {
+        "x": 14.28,
+        "y": 7.914,
+        "z": -34.045
+      },
+      "rotation": {
+        "x": 0,
+        "y": -1.571,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.6,
+        "y": 1,
+        "z": 0.6
+      },
+      "range": 1.4,
+      "heightOffset": 0,
+      "prompt": "Sit"
+    },
+    "lift-0": {
+      "id": "lift-0",
+      "type": "lift",
+      "kit": "cyber",
+      "name": "Lift",
+      "position": {
+        "x": 4.633,
+        "y": 1.202,
+        "z": 8.923
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 2.1,
+        "y": 2.2,
+        "z": 2.1
+      },
+      "group": "Freight lift",
+      "floor": 0,
+      "floorLabel": "Street"
+    },
+    "lift-1": {
+      "id": "lift-1",
+      "type": "lift",
+      "kit": "cyber",
+      "name": "Lift",
+      "position": {
+        "x": 4.633,
+        "y": 8.58,
+        "z": 8.923
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 2.1,
+        "y": 2.2,
+        "z": 2.1
+      },
+      "group": "Freight lift",
+      "floor": 1,
+      "floorLabel": "Terrace"
+    },
+    "lift-2": {
+      "id": "lift-2",
+      "type": "lift",
+      "kit": "cyber",
+      "name": "Lift",
+      "position": {
+        "x": 4.633,
+        "y": 13.85,
+        "z": 8.923
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 2.1,
+        "y": 2.2,
+        "z": 2.1
+      },
+      "group": "Freight lift",
+      "floor": 2,
+      "floorLabel": "Roof"
+    },
+    "gravity-up": {
+      "id": "gravity-up",
+      "type": "gravity-zone",
+      "kit": "cyber",
+      "name": "Gravity shaft",
+      "position": {
+        "x": 4.633,
+        "y": 0.085,
+        "z": 11.217
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1.9,
+        "y": 1,
+        "z": 1.9
+      },
+      "height": 13.015,
+      "strength": 6
+    },
+    "courier": {
+      "id": "courier",
+      "type": "spline",
+      "kit": "cyber",
+      "name": "Flying courier",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "points": [
+        0.1,
+        9.9,
+        14.4,
+        0.1,
+        9.9,
+        12.42,
+        0.1,
+        9.9,
+        10.44,
+        0.1,
+        9.9,
+        8.46,
+        0.1,
+        9.9,
+        6.48,
+        0.1,
+        9.9,
+        4.5,
+        0.1,
+        9.9,
+        2.52,
+        0.1,
+        9.9,
+        0.54,
+        0.1,
+        9.9,
+        -1.44,
+        0.1,
+        9.9,
+        -3.42,
+        0.1,
+        9.9,
+        -5.4,
+        -0.05,
+        10.35,
+        -6.9,
+        -0.2,
+        10.8,
+        -8.4,
+        -0.275,
+        11.175,
+        -9.9,
+        -0.35,
+        11.55,
+        -11.4,
+        -0.425,
+        11.925,
+        -12.9,
+        -0.5,
+        12.3,
+        -14.4,
+        -0.5,
+        12.75,
+        -16.2,
+        -0.5,
+        13.2,
+        -18,
+        -0.55,
+        13.2,
+        -19.5,
+        -0.6,
+        13.2,
+        -21,
+        -1.067,
+        13.2,
+        -22.8,
+        -1.533,
+        13.2,
+        -24.6,
+        -2,
+        13.2,
+        -26.4,
+        -2.15,
+        12.6,
+        -28.05,
+        -2.3,
+        12,
+        -29.7,
+        -2.45,
+        11.4,
+        -31.35,
+        -2.6,
+        10.8,
+        -33,
+        -4.067,
+        10.267,
+        -34,
+        -5.533,
+        9.733,
+        -35,
+        -7,
+        9.2,
+        -36,
+        -8.567,
+        9.133,
+        -35,
+        -10.133,
+        9.067,
+        -34,
+        -11.7,
+        9,
+        -33,
+        -11.7,
+        9,
+        -31,
+        -11.7,
+        9,
+        -29,
+        -11.7,
+        9,
+        -27,
+        -11.7,
+        9,
+        -25,
+        -11.7,
+        9,
+        -23,
+        -11.7,
+        9,
+        -21,
+        -11.7,
+        9,
+        -19,
+        -11.7,
+        9,
+        -17,
+        -11.7,
+        9,
+        -15,
+        -11.7,
+        8.964,
+        -13.023,
+        -11.7,
+        8.927,
+        -11.045,
+        -11.7,
+        8.891,
+        -9.068,
+        -11.7,
+        8.855,
+        -7.091,
+        -11.7,
+        8.818,
+        -5.114,
+        -11.7,
+        8.782,
+        -3.136,
+        -11.7,
+        8.745,
+        -1.159,
+        -11.7,
+        8.709,
+        0.818,
+        -11.7,
+        8.673,
+        2.795,
+        -11.7,
+        8.636,
+        4.773,
+        -11.7,
+        8.6,
+        6.75,
+        -11.483,
+        8.6,
+        8.458,
+        -11.267,
+        8.6,
+        10.167,
+        -11.05,
+        8.6,
+        11.875,
+        -10.833,
+        8.6,
+        13.583,
+        -10.617,
+        8.6,
+        15.292,
+        -10.4,
+        8.6,
+        17,
+        -8.6,
+        8.8,
+        17.833,
+        -6.8,
+        9,
+        18.667,
+        -5,
+        9.2,
+        19.5,
+        -3.725,
+        9.375,
+        18.225,
+        -2.45,
+        9.55,
+        16.95,
+        -1.175,
+        9.725,
+        15.675
+      ],
+      "closed": true,
+      "smoothness": 1000,
+      "display": false,
+      "color": "#5ad2ff",
+      "lineWidth": 3,
+      "opacity": 1,
+      "followerCount": 1,
+      "followerSpeed": 0.35,
+      "followerSpeedVariation": 0,
+      "followerOffsetVariation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "followerRotation": 0,
+      "preset": {
+        "type": "model",
+        "kit": "cyber",
+        "name": "Courier",
+        "url": "/assets/courier.glb",
+        "mime_type": "model/gltf-binary",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1.4,
+          "y": 1.4,
+          "z": 1.4
+        },
+        "opacity": 1
+      }
+    },
+    "music": {
+      "id": "music",
+      "type": "music-zone",
+      "kit": "cyber",
+      "name": "Night music",
+      "position": {
+        "x": 2.38,
+        "y": 3.655,
+        "z": -3.275
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "shape": "box",
+      "scale": {
+        "x": 70,
+        "y": 60,
+        "z": 90
+      },
+      "url": "/assets/audio/night-street.wav",
+      "volume": 0.25,
+      "fadeDistance": 25,
+      "loop": true,
+      "restartOnEnter": false
+    },
+    "portal-start": {
+      "id": "portal-start",
+      "type": "portal",
+      "kit": "cyber",
+      "name": "Start",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": 15
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "p_name": "Start",
+      "image": "",
+      "slug": "",
+      "cooldown": 1500,
+      "radius": 1,
+      "color": "#00ffff",
+      "opacity": 0,
+      "display": false
+    }
+  },
+  "params": {},
+  "createdAt": 1768925468915,
+  "updatedAt": 1798029084811
+}
