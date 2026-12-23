@@ -25,7 +25,7 @@ import { EMOTES } from "@/lib/emotes";
 import { gameStore, setFlying, setStarted, setPaused } from "@/lib/game-store";
 import { GeoView } from "@/lib/geo-view";
 import { WorldModules } from "@/lib/world-modules";
-import { worldPath, type World } from "@/lib/worlds";
+import { BASE_PATH, worldPath, type World } from "@/lib/worlds";
 
 // --- Input definitions ---
 const GAMEPLAY_INPUTS = {
@@ -227,7 +227,7 @@ export class GameScript {
     if (process.env.NODE_ENV !== "production") (globalThis as any).__game = this;
 
     // Create space - returns when fully loaded
-    const { space, reveal } = await createGame({ baseUrl: "", folder: worldPath(this.world) });
+    const { space, reveal } = await createGame({ baseUrl: BASE_PATH, folder: worldPath(this.world) });
     this.space = space;
     if (this.gone) return;
 
@@ -312,7 +312,7 @@ export class GameScript {
       anims: this.animStateMachine,
       gravity: GRAVITY,
     });
-    await this.modules.load(worldPath(this.world));
+    await this.modules.load(BASE_PATH + worldPath(this.world));
 
     // F: fly a drone instead of walking
     this.drone = new DroneFlight({

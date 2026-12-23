@@ -1,3 +1,5 @@
+import list from "../../public/worlds.json";
+
 /** The demo worlds, listed in `public/worlds.json`. */
 export interface World {
   id: string;
@@ -10,11 +12,10 @@ export interface World {
   credit?: string;
 }
 
-export async function loadWorlds(): Promise<World[]> {
-  const res = await fetch("/worlds.json");
-  if (!res.ok) throw new Error(`worlds.json could not be read (${res.status}).`);
-  return res.json();
-}
+/** Where the site is served, when not at the root: "/reliefjs". */
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+export const WORLDS: World[] = list.map((w) => ({ ...w, image: BASE_PATH + w.image }));
 
 /** The path in front of the world's own files: "" or "/worlds/district". */
 export const worldPath = (world: World) => (world.folder ? `/${world.folder}` : "");

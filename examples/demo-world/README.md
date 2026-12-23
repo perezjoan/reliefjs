@@ -1,5 +1,7 @@
 # Demo worlds
 
+Online: https://urbangeoanalytics.com/reliefjs/
+
 Two worlds, chosen on the first screen:
 
 - **Slum street** (`/?world=street`), for people who make games and virtual worlds: a shanty street at

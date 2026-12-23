@@ -81,7 +81,7 @@ function Worlds() {
   const place = useTouchScreen() ? "top-20" : "top-20 md:bottom-4 md:top-auto";
   if (!started) return null;
   return (
-    <a href="/" className={`${place} fixed left-4 z-40 rounded-md border border-white/10 bg-[#070e1f]/75 px-3 py-2 text-sm text-white/80 hover:border-[#5ad2ff] hover:text-white`}>
+    <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/`} className={`${place} fixed left-4 z-40 rounded-md border border-white/10 bg-[#070e1f]/75 px-3 py-2 text-sm text-white/80 hover:border-[#5ad2ff] hover:text-white`}>
       Other worlds
     </a>
   );

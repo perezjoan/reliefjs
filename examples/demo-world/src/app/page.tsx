@@ -2,34 +2,35 @@
 
 import dynamic from "next/dynamic";
 import { useSearchParams } from "next/navigation";
-import { Suspense, useEffect, useState } from "react";
+import { Suspense } from "react";
 import { WorldPicker } from "@/components/world-picker";
-import { loadWorlds, type World } from "@/lib/worlds";
+import { WORLDS } from "@/lib/worlds";
+
+const Loading = () => <p className="grid min-h-screen place-items-center text-white/75">Loading…</p>;
 
 const GameScene = dynamic(
   () => import("@/components/game-scene").then((mod) => mod.GameScene),
-  { ssr: false }
+  { ssr: false, loading: () => <Loading /> }
 );
 
 /** `/` asks which world; `/?world=district` goes straight in. */
 function Start() {
   const wanted = useSearchParams().get("world");
-  const [worlds, setWorlds] = useState<World[] | null>(null);
-  const [error, setError] = useState("");
-
-  useEffect(() => {
-    loadWorlds().then(setWorlds, (e) => setError(e.message));
-  }, []);
-
-  if (error) return <p className="p-8 text-white">{error}</p>;
-  if (!worlds) return null;
-  const world = worlds.find((w) => w.id === wanted);
-  return world ? <GameScene world={world} /> : <WorldPicker worlds={worlds} />;
+  const world = WORLDS.find((w) => w.id === wanted);
+  return world ? <GameScene world={world} /> : <WorldPicker worlds={WORLDS} />;
 }
 
+/** The start screen is in the page itself, for search engines and slow connections. */
 export default function StarterPage() {
   return (
-    <Suspense>
+    <Suspense
+      fallback={
+        <>
+          <div className="first-picker"><WorldPicker worlds={WORLDS} /></div>
+          <div className="first-loading"><Loading /></div>
+        </>
+      }
+    >
       <Start />
     </Suspense>
   );

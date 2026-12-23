@@ -72,7 +72,7 @@ function Loading({ world, failed }: { world: World; failed: boolean }) {
       <div className="relative p-8" role="status">
         <p className="text-2xl font-semibold">{world.title}</p>
         <p className="mt-1 text-white/80">{failed ? "This world could not be loaded." : "Loading…"}</p>
-        {failed && <a href="/" className="mt-3 inline-block underline">Choose another world</a>}
+        {failed && <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/`} className="mt-3 inline-block underline">Choose another world</a>}
       </div>
     </div>
   );

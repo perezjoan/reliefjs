@@ -4,8 +4,10 @@
 
 **3D worlds you can walk in, from games to real cities, in the browser.**
 
+**[Try the demo online](https://urbangeoanalytics.com/reliefjs/)** · [Relief.js page](https://urbangeoanalytics.com/algorithms-softwares/reliefjs/)
+
 > By [Joan Perez](https://github.com/perezjoan) / [Urban Geo Analytics](https://urbangeoanalytics.com), who also makes [OpenGeoWorld](https://github.com/perezjoan/opengeoworld).
-> Based on [awe](https://github.com/oncyberio/awe) by oncyber (MIT). Not affiliated with or endorsed by oncyber.
+> Based on [awe](https://github.com/oncyberio/awe) by [oncyber](https://oncyber.io) (MIT). Not affiliated with or endorsed by oncyber.
 
 Relief.js is a game engine built on [Three.js](https://threejs.org/), with physics, avatars, a drone, a visual editor, and
 real maps: put a world at its place on Earth, drop a GeoJSON or CSV file in, see the sun and shade of any day.
@@ -100,7 +102,8 @@ reliefjs/
 **On its own**
 - No outside server: avatars, animations, fonts, pictures and decoders come with the project
 
-Try them in the [demo worlds](examples/demo-world/README.md), a night street and a real Paris neighbourhood:
+Try them in the [demo worlds](examples/demo-world/README.md), a night street and a real Paris neighbourhood,
+[online](https://urbangeoanalytics.com/reliefjs/) or on your computer:
 
 ```bash
 pnpm install
