@@ -589,7 +589,9 @@ export class Mover {
     }
 
     // A stick held halfway walks at half the speed.
-    this._inputAmount = Math.min(1, this._direction.length());
+    const amount = this._direction.length();
+    // Turning the direction rounds a full 1 to 0.9999...: that must still be full speed.
+    this._inputAmount = amount > 1 - 1e-6 ? 1 : amount;
     this._direction.normalize();
     this._isMoving = this._inputAmount > 0;
 

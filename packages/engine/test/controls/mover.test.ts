@@ -143,6 +143,20 @@ describe("Mover", () => {
     expect(mover.speed).toBeCloseTo(10);
   });
 
+  it("runs at exactly full speed whichever way the camera looks", () => {
+    const target = { quaternion: new Quaternion() };
+    const { mover } = createMoverHarness({ target: target as any, movement: { speed: 10, acceleration: 0 } });
+    for (let i = 0; i < 360; i++) {
+      target.quaternion.setFromAxisAngle(new Vector3(0, 1, 0), i * 0.0371);
+      for (const [x, y] of [[0, 1], [1, 1], [-1, 0]]) {
+        mover.move(x, y);
+        mover.update(1 / 60);
+        // Not 9.999...: a game that runs from 10 would flip between walking and running.
+        expect(mover.speed).toBe(10);
+      }
+    }
+  });
+
   it("falls no faster than maxFallSpeed, in metres per second", () => {
     const { mover, characterController } = createMoverHarness({ jump: { maxFallSpeed: 30 } });
     characterController.update.mockImplementation(() => ({ onFloor: false, collidesWith: [] }));
