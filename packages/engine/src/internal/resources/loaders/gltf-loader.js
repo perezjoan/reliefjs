@@ -1,3 +1,4 @@
+import { pictureQueue } from "./picture-queue";
 import {
     AnimationClip,
     Bone,
@@ -2902,6 +2903,7 @@ class GLTFParser {
 
         let sourceURI = sourceDef.uri || "";
         let isObjectURL = false;
+        let file = null;
 
         if (sourceDef.bufferView !== undefined) {
             // Load binary image data from bufferView, if provided.
@@ -2910,10 +2912,10 @@ class GLTFParser {
                 .getDependency("bufferView", sourceDef.bufferView)
                 .then(function (bufferView) {
                     isObjectURL = true;
-                    const blob = new Blob([bufferView], {
+                    file = new Blob([bufferView], {
                         type: sourceDef.mimeType,
                     });
-                    sourceURI = URL.createObjectURL(blob);
+                    sourceURI = URL.createObjectURL(file);
                     return sourceURI;
                 });
         } else if (sourceDef.uri === undefined) {
@@ -2926,7 +2928,7 @@ class GLTFParser {
 
         const promise = Promise.resolve(sourceURI)
             .then(function (sourceURI) {
-                return new Promise(function (resolve, reject) {
+                return pictureQueue.load(() => new Promise(function (resolve, reject) {
                     let onLoad = resolve;
 
                     if (loader.isImageBitmapLoader === true) {
@@ -2944,7 +2946,7 @@ class GLTFParser {
                         undefined,
                         reject,
                     );
-                });
+                }));
             })
             .then(function (texture) {
                 // Clean up resources and configure Texture.
@@ -2952,6 +2954,9 @@ class GLTFParser {
                 if (isObjectURL === true) {
                     URL.revokeObjectURL(sourceURI);
                 }
+
+                // to decode the picture again after it was let go (static batches)
+                texture.source.file = file;
 
                 texture.userData.mimeType =
                     sourceDef.mimeType || getImageURIMimeType(sourceDef.uri);

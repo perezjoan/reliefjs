@@ -1,4 +1,4 @@
-import { Box3, Matrix4, Sphere, Vector3 } from "three";
+import { Box3, Sphere, Vector3 } from "three";
 
 /**
  * Bounding sphere of a skinned mesh that follows its current pose.
@@ -18,12 +18,8 @@ import { Box3, Matrix4, Sphere, Vector3 } from "three";
  * still contains it.
  */
 
-const _m = new Matrix4();
-const _bindInverse = new Matrix4();
 const _v = new Vector3();
-const _c = new Vector3();
 const _box = new Box3();
-const _corner = new Vector3();
 
 /** Per-bone spheres in bone space, or null if the mesh can't be measured. */
 export function measureBoneSpheres(mesh) {
@@ -76,22 +72,45 @@ export function measureBoneSpheres(mesh) {
 export function poseBoundingSphere(mesh, boneSpheres, target) {
     if (!boneSpheres || boneSpheres.length === 0) return false;
 
-    // Mesh space = bindMatrixInverse * bone.matrixWorld * (bone space)
-    _bindInverse.copy(mesh.bindMatrixInverse);
+    // Mesh space = bindMatrixInverse * bone.matrixWorld * (bone space). Written
+    // out: this runs for thousands of bones per frame.
+    const m = mesh.bindMatrixInverse.elements;
+    const meshScale = mesh.bindMatrixInverse.getMaxScaleOnAxis();
 
-    _box.makeEmpty();
+    let minX = Infinity, minY = Infinity, minZ = Infinity;
+    let maxX = -Infinity, maxY = -Infinity, maxZ = -Infinity;
 
-    for (const { bone, center, radius } of boneSpheres) {
-        _m.multiplyMatrices(_bindInverse, bone.matrixWorld);
+    for (let i = 0; i < boneSpheres.length; i++) {
+        const { bone, center, radius } = boneSpheres[i];
+        const b = bone.matrixWorld.elements;
 
-        _c.copy(center).applyMatrix4(_m);
+        const wx = b[0] * center.x + b[4] * center.y + b[8] * center.z + b[12];
+        const wy = b[1] * center.x + b[5] * center.y + b[9] * center.z + b[13];
+        const wz = b[2] * center.x + b[6] * center.y + b[10] * center.z + b[14];
 
-        const r = radius * _m.getMaxScaleOnAxis();
+        const x = m[0] * wx + m[4] * wy + m[8] * wz + m[12];
+        const y = m[1] * wx + m[5] * wy + m[9] * wz + m[13];
+        const z = m[2] * wx + m[6] * wy + m[10] * wz + m[14];
 
-        _box.expandByPoint(_corner.set(_c.x - r, _c.y - r, _c.z - r));
-        _box.expandByPoint(_corner.set(_c.x + r, _c.y + r, _c.z + r));
+        const scale = Math.sqrt(
+            Math.max(
+                b[0] * b[0] + b[1] * b[1] + b[2] * b[2],
+                b[4] * b[4] + b[5] * b[5] + b[6] * b[6],
+                b[8] * b[8] + b[9] * b[9] + b[10] * b[10]
+            )
+        );
+        const r = radius * scale * meshScale;
+
+        if (x - r < minX) minX = x - r;
+        if (y - r < minY) minY = y - r;
+        if (z - r < minZ) minZ = z - r;
+        if (x + r > maxX) maxX = x + r;
+        if (y + r > maxY) maxY = y + r;
+        if (z + r > maxZ) maxZ = z + r;
     }
 
+    _box.min.set(minX, minY, minZ);
+    _box.max.set(maxX, maxY, maxZ);
     _box.getBoundingSphere(target);
 
     return true;

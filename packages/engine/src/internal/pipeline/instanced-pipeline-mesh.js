@@ -7,6 +7,7 @@ import { Box3, Matrix4, Quaternion, Sphere, Vector3 } from "three";
 import Occlusion from "../occlusion";
 import { FPS_FLAGS } from "../constants";
 import { isFullShadowRefresh } from "./instanced-geometry";
+import StaticBatches from "./static-batch";
 
 const _center = new Vector3();
 const _box = new Box3();
@@ -255,8 +256,17 @@ export default class InstancedPipelineMesh extends PipelineMesh {
     this.instances.splice(index, 1);
   }
 
+  /** New settings: a batch would still draw the old ones. */
+  updateMaterials(material, rule) {
+    if (this._single != null) this._dropSingle();
+
+    super.updateMaterials(material, rule);
+  }
+
   _dropSingle() {
     const single = this._single;
+
+    if (single?.usable) StaticBatches.remove(this);
 
     if (single?.slot != null) {
       Occlusion.removeWall(this);
@@ -295,6 +305,18 @@ export default class InstancedPipelineMesh extends PipelineMesh {
       single.slot,
       _box.copy(geometry.boundingBox).applyMatrix4(_matrix)
     );
+  }
+
+  /** Only what is drawn and has never moved can hide things. */
+  _setWall(shown) {
+    const single = this._single;
+
+    if (single.isWall === (shown && single.places === 1)) return;
+
+    single.isWall = !single.isWall;
+
+    if (single.isWall) Occlusion.addWall(this);
+    else Occlusion.removeWall(this);
   }
 
   /**
@@ -346,6 +368,8 @@ export default class InstancedPipelineMesh extends PipelineMesh {
     single.keepSmall = wrapper.opts?.keepSmall === true;
     single.state = new Float64Array(11 + single.attributes.length).fill(NaN);
     single.next = new Float64Array(single.state.length);
+
+    StaticBatches.add(this);
 
     return single;
   }
@@ -415,12 +439,7 @@ export default class InstancedPipelineMesh extends PipelineMesh {
 
     const shown = wrapper.visible != false && wrapper.opacity != 0;
 
-    if (single.isWall !== (shown && single.places === 1)) {
-      single.isWall = !single.isWall;
-
-      if (single.isWall) Occlusion.addWall(this);
-      else Occlusion.removeWall(this);
-    }
+    this._setWall(shown);
 
     // the meshes sharing these buffers need them, even if this one is out of view
     if (geometry.isBufferSource) {

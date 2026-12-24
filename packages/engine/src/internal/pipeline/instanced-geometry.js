@@ -46,7 +46,7 @@ let _pixelScaleFov = null;
  * CSS pixels, so a limit means the same on every screen and quality setting
  * (drawing-buffer pixels change with DPR / ?quality).
  */
-function getPixelScale(camera) {
+export function getPixelScale(camera) {
     const frame = getFrame();
 
     if (_pixelScaleFrame !== frame || _pixelScaleFov !== camera.fov) {

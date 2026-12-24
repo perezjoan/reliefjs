@@ -21,6 +21,7 @@ import {
 import emitter from "../../engine-emitter";
 import { EngineEvents } from "../../engine-events";
 import { disposeThreeResources } from "../../utils/dispose";
+import { ClipPlayer } from "./clip-player";
 import { buildCollisionMeshFromScene } from "./build-collision-mesh";
 import Scene from "../../scene";
 
@@ -171,6 +172,8 @@ export default class ClassicWrapper extends Object3D {
     this._reach = null;
     this._pausedFor = 0;
     this._isPaused = false;
+    this._player = null;
+    this._mixerOnly = null;
     this._pauseEvent = this._pauseOffScreen.bind(this);
     emitter.on(EngineEvents.BEFORE_SCENE_RENDER, this._pauseEvent);
   }
@@ -357,7 +360,7 @@ export default class ClassicWrapper extends Object3D {
 
     this._pausedFor = 0;
 
-    this.mixer?.update(missed);
+    if (this.mixer) this._animate(missed);
     this.gltf.scene.updateMatrixWorld(true);
   }
 
@@ -490,13 +493,53 @@ export default class ClassicWrapper extends Object3D {
     }
   }
 
+  /** Lets the light player do the work of the mixer when it can (see clip-player.js). */
+  _animate(delta) {
+    const action = FPS_FLAGS.clipPlayer ? this._loopingAction() : null;
+
+    if (this._player != null && !this._player.canPlay(action)) this._releasePlayer();
+
+    if (action != null && this._player == null && this._mixerOnly !== action) {
+      this._player = ClipPlayer.create(this.mixer, action);
+
+      if (this._player != null) {
+        // whoever moves the mixer directly gets it back, for good
+        this.mixer.update = (time) => {
+          this._releasePlayer();
+          this._mixerOnly = action;
+
+          return this.mixer.update(time);
+        };
+      } else if (ClipPlayer.isPlain(this.mixer, action)) {
+        // not a clip for the light player (while it fades in: ask again)
+        this._mixerOnly = action;
+      }
+    }
+
+    (this._player ?? this.mixer).update(delta);
+  }
+
+  _releasePlayer() {
+    if (this._player == null) return;
+
+    delete this._player.mixer.update;
+    this._player.release();
+    this._player = null;
+  }
+
+  /** Before anything else is done with the mixer: nothing paused, no light player. */
+  _backToMixer() {
+    this._resume();
+    this._releasePlayer();
+  }
+
   update(delta) {
     if (this._isPaused) {
       this._pausedFor += delta;
       return;
     }
 
-    this.mixer.update(delta);
+    this._animate(delta);
 
     this._watchReach();
   }
@@ -520,7 +563,7 @@ export default class ClassicWrapper extends Object3D {
     }
 
     if (exists) {
-      this._resume();
+      this._backToMixer();
 
       // INIT
       this.addEvents();
@@ -615,7 +658,7 @@ export default class ClassicWrapper extends Object3D {
       return;
     }
 
-    this._resume();
+    this._backToMixer();
 
     delete this.activeAnimations[name];
 
@@ -639,7 +682,7 @@ export default class ClassicWrapper extends Object3D {
   };
 
   stopAll(removeEvents = true) {
-    this._resume();
+    this._backToMixer();
 
     this.activeAnimations = {};
 
@@ -653,7 +696,7 @@ export default class ClassicWrapper extends Object3D {
   }
 
   setAnimationAtTime(animation, val) {
-    this._resume();
+    this._backToMixer();
 
     let clipAnim = this.animations.find((anim) => anim.name == animation);
 
@@ -703,7 +746,7 @@ export default class ClassicWrapper extends Object3D {
   }
 
   removeEvents() {
-    this._resume();
+    this._backToMixer();
 
     if (this.updateEvent != null) {
       emitter.off(EngineEvents.PRE_RENDER, this.updateEvent);

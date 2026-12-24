@@ -252,11 +252,16 @@ export const FPS_FLAGS = {
     animMaxDistance: Infinity,
     // do not draw what is behind walls (see occlusion/index.js)
     occlusion: true,
+    // draw the still meshes together (see pipeline/static-batch/index.js)
+    staticBatch: true,
     // physics: before each step refresh only the bodies (and their parents)
     // instead of the whole scene; the frame is drawn after its own full
     // update anyway (see rapier-physics-engine.ts). false = the whole scene
     // once per frame, on the first step.
     physicsBodiesOnly: true,
+    // animated models that loop one clip: play it without three's mixer
+    // (see media/model/clip-player.js)
+    clipPlayer: true,
 };
 
 if (FRONT_END) {

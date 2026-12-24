@@ -150,9 +150,9 @@ export class ChunkManager {
 		let arrived = false;
 
 		try {
-			if (targetKey !== this._currentKey) {
-				await this.loadChunk(targetKey);
-			}
+			// Also when it is the current chunk: it may still be loading, and
+			// its floor may not be there yet.
+			await this.loadChunk(targetKey);
 			arrived = this._currentKey === targetKey && this._currentChunkLoaded;
 
 			if (!arrived) {

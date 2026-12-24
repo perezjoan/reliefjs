@@ -91,6 +91,30 @@ describe("travelTo", () => {
 		expect(avatar.rigidBody.teleport).toHaveBeenCalled();
 	});
 
+	it("waits for the models of the current chunk when it is still loading", async () => {
+		CHUNK_FILES["0_0_5"] = { id: "0_0_5", presets: {}, assets: { floor: { id: "floor", type: "model" } } };
+		installFetch();
+
+		const avatar = makeAvatar();
+		const manager = makeManager(avatar);
+		let floorReady: (value: any) => void = () => {};
+		manager._space.components.create = () => new Promise((resolve) => (floorReady = resolve));
+
+		const loading = manager.loadChunk("0_0_5");
+		await vi.waitFor(() => expect(manager.currentKey).toBe("0_0_5"));
+
+		let arrived = false;
+		const travel = manager.travelTo(new Vector3(0, 0.1, 50010), avatar).then(() => (arrived = true));
+		await new Promise((r) => setTimeout(r, 10));
+		expect(arrived).toBe(false);
+		expect(avatar.rigidBody.enabled).toBe(false);
+
+		floorReady({ id: "floor" });
+		await Promise.all([loading, travel]);
+		expect(avatar.rigidBody.enabled).toBe(true);
+		delete CHUNK_FILES["0_0_5"];
+	});
+
 	it("still reaches the destination when a transition is already in flight", async () => {
 		// The actual failure: walking into a portal starts a boundary
 		// transition, then the directory UI calls travelTo before it finishes.

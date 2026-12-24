@@ -189,7 +189,8 @@ export function withTimeout<T>(
     return Promise.race([promise, timeoutPromise]);
 }
 
-export const LOAD_TIMEOUT = 60_000;
+/** A component that is not ready by then is given up on: long enough for a slow computer. */
+export const LOAD_TIMEOUT = 180_000;
 
 export async function hash(data: ArrayBuffer | string | object) {
     //
